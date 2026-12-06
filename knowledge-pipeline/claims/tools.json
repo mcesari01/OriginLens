@@ -1,0 +1,137 @@
+[
+  {
+    "key": "homebrew-cache-holds-downloads",
+    "statement": "Homebrew keeps the files it downloads here and clears out stale locks, outdated downloads and old versions when it cleans up, which it does by itself from time to time.",
+    "stance": "supports",
+    "sourceKeys": [
+      "homebrew-faq",
+      "homebrew-manpage"
+    ],
+    "reviewedBy": "project-maintainer",
+    "reviewedAt": "2026-09-27",
+    "notes": "Summary of the FAQ and the manual page."
+  },
+  {
+    "key": "npm-cache-is-self-healing",
+    "statement": "npm describes this cache as self-healing and says the only reason to clear it is to get disk space back; packages are downloaded again when they are needed.",
+    "stance": "supports",
+    "sourceKeys": [
+      "npm-cache-docs"
+    ],
+    "reviewedBy": "project-maintainer",
+    "reviewedAt": "2026-09-27",
+    "notes": "Summary of npm's cache documentation."
+  },
+  {
+    "key": "pip-cache-saves-downloads",
+    "statement": "pip keeps downloaded packages and built wheels here so it does not fetch them again; removing them only costs time and network traffic later.",
+    "stance": "supports",
+    "sourceKeys": [
+      "pip-caching-docs"
+    ],
+    "reviewedBy": "project-maintainer",
+    "reviewedAt": "2026-09-27",
+    "notes": "Summary of pip's caching documentation."
+  },
+  {
+    "key": "gradle-caches-are-managed",
+    "statement": "Gradle keeps downloaded dependencies and build caches in its home folder and removes what has not been used for a while on its own; anything missing is fetched or built again.",
+    "stance": "supports",
+    "sourceKeys": [
+      "gradle-directory-layout"
+    ],
+    "reviewedBy": "project-maintainer",
+    "reviewedAt": "2026-09-27",
+    "notes": "Summary of Gradle's directory layout documentation."
+  },
+  {
+    "key": "cocoapods-cache-holds-downloads",
+    "statement": "CocoaPods keeps the pods it downloads in this cache, and its own command clears the cache for one pod or all of them.",
+    "stance": "supports",
+    "sourceKeys": [
+      "cocoapods-commands"
+    ],
+    "reviewedBy": "project-maintainer",
+    "reviewedAt": "2026-09-27",
+    "notes": "Summary of the CocoaPods command reference."
+  },
+  {
+    "key": "electron-cache-next-to-app-data",
+    "statement": "Apps built on Electron keep the browser engine's disk cache inside their own Application Support folder, next to cookies and local storage, and rebuild it when it is missing.",
+    "stance": "supports",
+    "sourceKeys": [
+      "electron-app-paths"
+    ],
+    "reviewedBy": "project-maintainer",
+    "reviewedAt": "2026-09-27",
+    "notes": "Summary of Electron's app.getPath documentation for userData and sessionData."
+  },
+  {
+    "key": "chromium-profile-versus-cache",
+    "statement": "Chromium keeps your profile — history, bookmarks and cookies — in Application Support, and puts the browser cache in a separate folder inside Caches.",
+    "stance": "supports",
+    "sourceKeys": [
+      "chromium-user-data-dir"
+    ],
+    "reviewedBy": "project-maintainer",
+    "reviewedAt": "2026-09-27",
+    "notes": "Summary of the Chromium user data directory document."
+  },
+  {
+    "key": "jetbrains-caches-are-rebuilt",
+    "statement": "JetBrains IDEs keep caches and logs apart from settings, rebuild cached files the next time a project is opened, and delete the caches of older versions themselves.",
+    "stance": "supports",
+    "sourceKeys": [
+      "jetbrains-directories",
+      "jetbrains-invalidate-caches"
+    ],
+    "reviewedBy": "project-maintainer",
+    "reviewedAt": "2026-09-27",
+    "notes": "Summary of the directories page and the invalidate-caches page."
+  },
+  {
+    "key": "jetbrains-settings-location",
+    "statement": "JetBrains IDEs keep your configuration and the plugins you installed in Application Support, in a folder named after the product and its version.",
+    "stance": "supports",
+    "sourceKeys": [
+      "jetbrains-directories"
+    ],
+    "reviewedBy": "project-maintainer",
+    "reviewedAt": "2026-09-27",
+    "notes": "Summary of the JetBrains directories page."
+  },
+  {
+    "key": "vscode-keeps-settings-here",
+    "statement": "Visual Studio Code keeps your settings file inside its folder in Application Support, alongside the rest of the editor's own data.",
+    "stance": "supports",
+    "sourceKeys": [
+      "vscode-settings-docs"
+    ],
+    "reviewedBy": "project-maintainer",
+    "reviewedAt": "2026-09-27",
+    "notes": "Summary of the VS Code settings documentation."
+  },
+  {
+    "key": "vscode-folder-is-mixed",
+    "statement": "The folder holds both throwaway data and things you would miss: the editor's caches sit next to your settings and the state of your workspaces.",
+    "stance": "supports",
+    "sourceKeys": [
+      "vscode-settings-docs",
+      "electron-app-paths"
+    ],
+    "reviewedBy": "project-maintainer",
+    "reviewedAt": "2026-09-27",
+    "notes": "Combines the documented settings location with Electron's description of cache folders inside the same directory."
+  },
+  {
+    "key": "docker-disk-image-holds-everything",
+    "statement": "Docker Desktop keeps every image, container and volume in one disk image file, frees space only when images are deleted, and warns against moving the file in the Finder.",
+    "stance": "supports",
+    "sourceKeys": [
+      "docker-desktop-mac-faq"
+    ],
+    "reviewedBy": "project-maintainer",
+    "reviewedAt": "2026-09-27",
+    "notes": "Summary of the Docker Desktop macOS FAQ."
+  }
+]

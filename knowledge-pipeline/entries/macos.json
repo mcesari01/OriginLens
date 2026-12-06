@@ -1,0 +1,160 @@
+[
+  {
+    "key": "user-caches-folder",
+    "title": "macOS cache folder",
+    "pattern": "~/Library/Caches/*",
+    "category": "caches",
+    "contentKind": "cache",
+    "creator": null,
+    "applicationIdentifier": null,
+    "regenerability": "automatic",
+    "appliesToDescendants": true,
+    "purposeClaim": "caches-folder-is-recreatable",
+    "supportingClaims": [],
+    "safetyConditions": [
+      "The app that owns the folder is closed.",
+      "You do not depend on something you downloaded inside it being available offline."
+    ],
+    "contraindications": [
+      "Some apps put downloads or offline content in their cache folder; check before removing a large one."
+    ],
+    "confidence": 0.92,
+    "maximumRecommendedSafetyLevel": "safe",
+    "macOSVersions": [],
+    "applicationVersions": [],
+    "requirements": [],
+    "status": "verified",
+    "lastVerifiedAt": "2026-09-16"
+  },
+  {
+    "key": "application-support-folder",
+    "title": "Application support data",
+    "pattern": "~/Library/Application Support/*",
+    "category": "applicationSupport",
+    "contentKind": "applicationSupport",
+    "creator": null,
+    "applicationIdentifier": null,
+    "regenerability": "manual",
+    "appliesToDescendants": false,
+    "purposeClaim": "application-support-is-app-data",
+    "supportingClaims": [],
+    "safetyConditions": [
+      "The app was uninstalled and you do not plan to reinstall it."
+    ],
+    "contraindications": [
+      "It often holds licences, accounts, profiles or documents that exist nowhere else.",
+      "Parts of it may be caches, but the folder as a whole is not disposable."
+    ],
+    "confidence": 0.9,
+    "maximumRecommendedSafetyLevel": "reviewRequired",
+    "macOSVersions": [],
+    "applicationVersions": [],
+    "requirements": [],
+    "status": "verified",
+    "lastVerifiedAt": "2026-09-16"
+  },
+  {
+    "key": "preferences-folder",
+    "title": "Application settings",
+    "pattern": "~/Library/Preferences/*",
+    "category": "applicationSupport",
+    "contentKind": "settings",
+    "creator": null,
+    "applicationIdentifier": null,
+    "regenerability": "manual",
+    "appliesToDescendants": true,
+    "purposeClaim": "preferences-are-settings",
+    "supportingClaims": [],
+    "safetyConditions": [],
+    "contraindications": [
+      "Removing a preferences file resets that app to its defaults.",
+      "macOS caches preferences while apps run, so changes made in the Finder can be overwritten."
+    ],
+    "confidence": 0.95,
+    "maximumRecommendedSafetyLevel": "highRisk",
+    "macOSVersions": [],
+    "applicationVersions": [],
+    "requirements": [],
+    "status": "verified",
+    "lastVerifiedAt": "2026-09-16"
+  },
+  {
+    "key": "ios-device-backups",
+    "title": "iPhone and iPad backups",
+    "pattern": "~/Library/Application Support/MobileSync/Backup",
+    "category": "userData",
+    "contentKind": "userData",
+    "creator": "Finder",
+    "applicationIdentifier": null,
+    "regenerability": "manual",
+    "appliesToDescendants": true,
+    "purposeClaim": "device-backups-live-here",
+    "supportingClaims": [],
+    "safetyConditions": [
+      "The backup is of a device you no longer own, and you have another copy of anything you need."
+    ],
+    "contraindications": [
+      "A backup may be the only copy of what was on a device.",
+      "Remove backups from the Finder, which knows which device each one belongs to."
+    ],
+    "confidence": 0.95,
+    "maximumRecommendedSafetyLevel": "highRisk",
+    "macOSVersions": [],
+    "applicationVersions": [],
+    "requirements": [],
+    "status": "verified",
+    "lastVerifiedAt": "2026-09-16"
+  },
+  {
+    "key": "photos-library",
+    "title": "Photos library",
+    "pattern": "**/*.photoslibrary",
+    "category": "userData",
+    "contentKind": "userData",
+    "creator": "Photos",
+    "applicationIdentifier": "com.apple.Photos",
+    "regenerability": "none",
+    "appliesToDescendants": true,
+    "purposeClaim": "photos-library-holds-your-pictures",
+    "supportingClaims": [],
+    "safetyConditions": [],
+    "contraindications": [
+      "Folders inside the library, such as thumbnails and derivatives, look like caches but belong to the library.",
+      "Remove photos in the Photos app; changing the package in the Finder can damage the library."
+    ],
+    "confidence": 0.95,
+    "maximumRecommendedSafetyLevel": "highRisk",
+    "macOSVersions": [],
+    "applicationVersions": [],
+    "requirements": [],
+    "status": "verified",
+    "lastVerifiedAt": "2026-09-16"
+  },
+  {
+    "key": "xcode-derived-data",
+    "title": "Xcode DerivedData",
+    "pattern": "~/Library/Developer/Xcode/DerivedData",
+    "category": "developerArtifacts",
+    "contentKind": "generatedOutput",
+    "creator": "Xcode",
+    "applicationIdentifier": "com.apple.dt.Xcode",
+    "regenerability": "onDemand",
+    "appliesToDescendants": true,
+    "purposeClaim": "derived-data-is-rebuilt",
+    "supportingClaims": [],
+    "safetyConditions": [
+      "Xcode is closed.",
+      "You can afford one slow build and one re-index afterwards."
+    ],
+    "contraindications": [
+      "Apple's documentation does not describe this folder, so the evidence here is community reporting."
+    ],
+    "confidence": 0.85,
+    "maximumRecommendedSafetyLevel": "reviewRequired",
+    "macOSVersions": [],
+    "applicationVersions": [],
+    "requirements": [{ "kind": "ownerApplicationNotRunning" }],
+    "status": "verified",
+    "lastVerifiedAt": "2026-09-16"
+  }
+]

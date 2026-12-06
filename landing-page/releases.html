@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Release Notes — OriginLens</title>
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="index.html"><img src="assets/icon.png" alt="" width="32" height="32"> OriginLens</a>
+    </nav>
+  </header>
+  <main class="legal" id="main">
+    <h1>Release Notes</h1>
+
+    <section class="latest-download" aria-labelledby="latest-title">
+      <h2 id="latest-title">Download version <span data-config="latestVersion">0.4.7</span> <span class="beta-badge">Public beta</span></h2>
+      <p class="unpublished" data-unpublished hidden>Not published for download yet.</p>
+      <p><a class="button primary" data-link="downloadURL" data-requires-download href="https://github.com/mcesari01/OriginLens/releases/download/v0.4.7/OriginLens-0.4.7.dmg">Download</a> <span class="muted">Disk image, <span data-config="downloadSize">4.7 MB</span> · build dated <span data-config="releaseDate">2026-11-15</span></span></p>
+      <p class="checksum">SHA-256 (.dmg): <code data-config="checksum">fc6c6b45bb3d584873fec3de92c00f41d007af9262e929567dff82e0975d187e</code></p>
+      <p class="checksum">ZIP: <a data-link="downloadZipURL" data-requires-download href="https://github.com/mcesari01/OriginLens/releases/download/v0.4.7/OriginLens-0.4.7.zip">OriginLens-<span data-config="latestVersion">0.4.7</span>.zip</a> · SHA-256: <code data-config="zipChecksum">1d9b5a435d9d95d11529a1291b7e91e6ab342aa48d5e49e9369137a5344cb253</code></p>
+      <p class="muted">Intended for <span data-config="minimumMacOS">macOS 14 Sonoma or later</span> on Apple silicon and Intel. Release checks ran on macOS 27 with Apple silicon. The 0.4.6 to 0.4.7 migration also passed in a macOS Sonoma 14.8.7 virtual machine on Apple silicon. Intel Macs and other macOS versions remain unverified. Public beta: the app has an ad-hoc signature, not an Apple Developer ID, and is not notarized by Apple. On its first launch, and again after each update, open System Settings &rsaquo; Privacy &amp; Security and choose &ldquo;Open Anyway&rdquo; (macOS may ask for an administrator name and password). Full Disk Access, if you use it, may have to be removed and added again after an update. <a href="index.html#first-launch">Step by step</a>.</p>
+    </section>
+
+    <!-- New release notes: publish-site.sh inserts them below this line. -->
+
+    <article class="release-entry" data-version="0.4.7">
+      <h3>0.4.7 <span class="muted">· 2026-11-15</span></h3>
+      <p>Uses a new macOS app identifier. macOS treats it as a new app, so scan history, cleanup history, settings, folder permissions and Full Disk Access do not carry over from 0.4.6. Before updating, restore any cleanups you still need to undo in 0.4.6, or keep that version available. Items already in the Trash remain there and can still be restored with Finder. Grant folder access again in 0.4.7.</p>
+    </article>
+
+    <article class="release" data-version="0.4.6">
+      <h2>Version 0.4.6 <span class="muted">· 2026-09-30</span></h2>
+      <p>A crash fix, and a safety rule that now holds however you choose.</p>
+      <ul>
+        <li>Opening Duplicates no longer closes OriginLens on macOS 27. The notice in Uninstall about access to your home folder had the same flaw and is fixed too.</li>
+        <li>One copy of a duplicate is always kept, even when you add the copies from different places — the duplicates list, the Explorer, the suggestions, or a folder added to the review. Before, only copies ticked in Duplicates counted.</li>
+        <li>A search result opens wherever you click on its row, not only on its icon or name.</li>
+      </ul>
+    </article>
+
+    <article class="release" data-version="0.4.5">
+      <h2>Version 0.4.5 <span class="muted">· 2026-09-29</span></h2>
+      <p>Clearer about what it reads, and a safer reset.</p>
+      <ul>
+        <li>The permission prompts, the first screen and Settings say exactly what OriginLens reads: metadata only when it scans; file contents only if you run the optional duplicate analysis, and only on your Mac.</li>
+        <li>Delete Scan History and Cached Data now warns first that earlier cleanups can no longer be put back from OriginLens, reports a failure instead of claiming success, and leaves no copy of the deleted records behind in the database's log.</li>
+        <li>On the storage map, blocks too small to read or click are grouped into one “… more items” block; clicking it lists them, and <strong>Show in List</strong> opens the full list.</li>
+        <li>The disk image opens to a window that shows where to drag OriginLens and what macOS asks the first time you open it.</li>
+        <li><a href="download">originlens.pages.dev/download</a> always leads to the newest version, and the app's own download link uses it.</li>
+        <li>Paths inside your home folder appear as <code>~/…</code>, and counts read naturally (“1 independent source”, “within the last 2 days”).</li>
+      </ul>
+    </article>
+
+    <article class="release" data-version="0.4.4">
+      <h2>Version 0.4.4 <span class="muted">· 2026-09-27</span></h2>
+      <p>Support development, optionally, on Ko-fi.</p>
+      <ul>
+        <li>“Support development” — in the card after a completed scan, the Help menu, About and Settings — opens <a href="https://ko-fi.com/csrworksapp" rel="noopener">OriginLens's page on Ko-fi</a>. It stays optional and unlocks nothing.</li>
+      </ul>
+    </article>
+
+    <article class="release" data-version="0.4.3">
+      <h2>Version 0.4.3 <span class="muted">· 2026-09-26</span></h2>
+      <p>Help &amp; contact works.</p>
+      <ul>
+        <li>Contact &amp; Help, in the Help menu, About and Settings, opens <a href="contact.html">the contact page</a>, which gives the address to write to.</li>
+        <li>The “Support development” card stays hidden until there is a page for it.</li>
+      </ul>
+    </article>
+
+    <article class="release" data-version="0.4.2">
+      <h2>Version 0.4.2 <span class="muted">· 2026-09-25</span></h2>
+      <p>The first version you can download from this site.</p>
+      <ul>
+        <li>The app's links lead here: release notes, privacy policy and website. The About window no longer reports an unconfigured build.</li>
+        <li>No support or contact link until there is one: both are hidden instead of opening a placeholder.</li>
+        <li>This site answers an unknown address with a real “Page not found”.</li>
+      </ul>
+    </article>
+
+    <article class="release" data-version="0.4.1">
+      <h2>Version 0.4.1 <span class="muted">· 2026-09-23</span></h2>
+      <p>Smaller fixes after the first scans of a whole disk.</p>
+      <ul>
+        <li>The uninstaller shows each application's own icon.</li>
+        <li>The inspector button appears only in Explorer and Suggestions, where there is an inspector to open.</li>
+        <li>Online-only cloud folders (iCloud Drive, OneDrive, Dropbox…) are left closed instead of making the service download their contents list; Diagnostics lists them as online-only.</li>
+        <li>Diagnostics explains that, with Full Disk Access on, the folders still refused are kept by macOS for its own services.</li>
+      </ul>
+      <p class="muted">Not published for download on this site: 0.4.1 was built and kept for private testing.</p>
+    </article>
+
+    <article class="release" data-version="0.4.0">
+      <h2>Version 0.4.0 <span class="muted">· 2026-09-23</span></h2>
+      <p>Scan the whole Mac.</p>
+      <ul>
+        <li>Macintosh HD is scanned in full. macOS joins the startup disk's read-only system volume and its data volume with firmlinks — /Users, /Applications, /Library and a few more. OriginLens used to stop at them and measured only the system's 13 GB; it now follows them, counts the data volume once, and still stays out of external disks, disk images and the volumes macOS keeps for itself.</li>
+        <li>Volumes that are not entered are listed as such, not as folders that “disappeared during the scan”. After a scan of the whole disk, the Overview says how much of the used space was not measured, and why.</li>
+        <li>A new first screen: your home folder or the whole Mac, how full the disk is, whether Full Disk Access is on, and the button that opens the right page of System Settings.</li>
+        <li>Full Disk Access is checked again when you come back from System Settings.</li>
+        <li>The disk image opens without a warning; only the app needs <strong>Open Anyway</strong>, once.</li>
+      </ul>
+      <p class="muted">Not published for download on this site: 0.4.0 was built and kept for private testing.</p>
+    </article>
+
+    <article class="release" data-version="0.3.0">
+      <h2>Version 0.3.0 <span class="muted">· 2026-09-21</span></h2>
+      <p>Shorter to read, same safety. Every screen where you decide something shows the decision first and keeps the reasoning one click away.</p>
+      <ul>
+        <li>The inspector leads with the safety label, the size, one sentence about what the item is, what actually happens if you remove it, and <strong>Add to Review</strong>. Reasoning, sources, path and figures are under <strong>Why?</strong> and <strong>Show details</strong>.</li>
+        <li>Protected items show the reason they are protected — no confidence or risk percentages for a decision that is not being made.</li>
+        <li>Three observations are shown; <strong>Show all</strong> reveals the rest.</li>
+        <li>Suggestions and Cleanup Review rows show the item, its size and its safety label, plus a warning only when it changes what you should do.</li>
+        <li>The uninstaller shows one line per item, with a badge that separates an exact identifier match from a match on the name only.</li>
+        <li>Onboarding puts the scan button first; plainer words throughout.</li>
+        <li><strong>Fixed:</strong> opening History after a cleanup could close the app.</li>
+      </ul>
+      <p class="muted">Never published for download: 0.3.0 was built and kept for private testing.</p>
+    </article>
+
+    <article class="release" data-version="0.2.0">
+      <h2>Version 0.2.0 <span class="muted">· 2026-09-19</span></h2>
+      <p>Uninstall an app together with what it left behind.</p>
+      <ul>
+        <li>New <strong>Uninstall</strong> section: the app plus the data it left in your Library — caches, application support, containers, settings, saved window state, web data, cookies, logs and login items — each with its size, what that folder holds, how it was matched and the usual safety level and explanation.</li>
+        <li>Matching is literal: the name has to <em>be</em> the app's bundle identifier, carry it (shared containers), or <em>be</em> the app's name. No substring or prefix guessing, and a match on the name alone is labelled an inference and never preselected.</li>
+        <li>A deliberately narrow search: a fixed list of Library folders and the app bundle itself. Documents, Desktop and the rest of your home folder are out of scope.</li>
+        <li>Protected items are listed under “Found, but kept”, with the reason, instead of being hidden.</li>
+        <li>Settings and the application itself are high risk and need an individual confirmation; only clearly regenerable data is preselected.</li>
+        <li>An app that is running is refused until you quit it, and macOS's own applications are refused outright.</li>
+        <li>Nothing is removed from the Uninstall screen: the selection goes to the usual cleanup review — dry run, explicit confirmation, a move to the Trash, a journal and Put Back.</li>
+      </ul>
+      <p class="muted">Never published for download: 0.2.0 was built and kept for private testing.</p>
+    </article>
+
+    <article class="release" data-version="0.1.0">
+      <h2>Version 0.1.0 <span class="muted">· 2026-09-19</span></h2>
+      <p>First release. Free, with no account and no locked features.</p>
+      <ul>
+        <li>Fast, cancellable scanning of your Home folder, individual folders and volumes, with live results.</li>
+        <li>Deterministic classification of caches, logs, crash reports, browser data, developer artifacts, installers, archives, virtual machines, media and personal data.</li>
+        <li>Plain-language explanations with safety level, confidence, risk score and evidence for every item.</li>
+        <li>Layered storage map, sortable list, search, and a detail inspector.</li>
+        <li>Cleanup review with dry run, explicit confirmation, Trash-only removal, operation history and Put Back.</li>
+        <li>Opt-in duplicate detection using size grouping and SHA-256 fingerprints.</li>
+      </ul>
+      <p class="muted">Never published for download: 0.1.0 was built and kept for private testing.</p>
+    </article>
+  </main>
+  <footer class="site-footer"><p><a href="index.html">Back to OriginLens</a> · <a href="privacy.html">Privacy</a> · <a href="contact.html">Help &amp; contact</a></p></footer>
+  <script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "productName": "OriginLens",
+  "latestVersion": "0.4.7",
+  "releaseDate": "2026-11-15",
+  "minimumMacOS": "macOS 14 Sonoma or later",
+  "downloadURL": "https://github.com/mcesari01/OriginLens/releases/download/v0.4.7/OriginLens-0.4.7.dmg",
+  "downloadZipURL": "https://github.com/mcesari01/OriginLens/releases/download/v0.4.7/OriginLens-0.4.7.zip",
+  "downloadSize": "4.7 MB",
+  "checksum": "fc6c6b45bb3d584873fec3de92c00f41d007af9262e929567dff82e0975d187e",
+  "zipChecksum": "1d9b5a435d9d95d11529a1291b7e91e6ab342aa48d5e49e9369137a5344cb253",
+  "downloadsPublished": true,
+  "privacyURL": "privacy.html",
+  "releaseNotesURL": "releases.html",
+  "websiteURL": "https://originlens.pages.dev",
+  "supportURL": "https://ko-fi.com/csrworksapp"
+}

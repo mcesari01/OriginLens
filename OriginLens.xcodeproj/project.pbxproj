@@ -1,0 +1,804 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		041FBBE7E350C98A9585A624 /* OriginLensScanner in Frameworks */ = {isa = PBXBuildFile; productRef = 12F7D380321D435BA7BEEEA2 /* OriginLensScanner */; };
+		065BC3E57C5E58CF24105118 /* UninstallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 357603B33CE50F0CAC90585E /* UninstallView.swift */; };
+		19E092C15F2C5A2B472B9723 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E02D17C470902DE781886E4 /* Theme.swift */; };
+		1EAC11E286953039C1B6D5AD /* OriginLensCleanup in Frameworks */ = {isa = PBXBuildFile; productRef = 25818779AAD10059FF39174D /* OriginLensCleanup */; };
+		1FAA0CC3B0FFB91ECC4CE094 /* OverviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D35C516E80708984F1D4AB07 /* OverviewView.swift */; };
+		24BB2364E0897852BB1B44C3 /* OriginLensApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1AA335991768417A2971F3D6 /* OriginLensApp.swift */; };
+		2893A2CD745352A773A60BA0 /* DisplayPath.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DB1248BE7A16C6BD5E479B3 /* DisplayPath.swift */; };
+		29AB6C6FFA67E61995347B40 /* AuditSnapshots.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54A24EE9221D43B99A6D38E9 /* AuditSnapshots.swift */; };
+		29AF1B3D035EC26EBD868836 /* OriginLensTestSupport in Frameworks */ = {isa = PBXBuildFile; productRef = 43ED828574B516955EB3F313 /* OriginLensTestSupport */; };
+		30CE950FBE02EDADF99D554A /* StorageMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A95D8E2C77238E54E1059AC7 /* StorageMapView.swift */; };
+		41B60BC037B8D96FC9D825C0 /* CommunitySearchSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59D6266E019BEF9BB10AA846 /* CommunitySearchSheet.swift */; };
+		427B8EA5EBB9A80DAE447BC2 /* ExplorerController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25D47329B3B9073F8198AD28 /* ExplorerController.swift */; };
+		4AAF38C90171E31BDFA9B67E /* OriginLensUninstall in Frameworks */ = {isa = PBXBuildFile; productRef = C8AA53FD34CD9A603F50CD05 /* OriginLensUninstall */; };
+		4E5571C31C44F96F0781338B /* DiagnosticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EF1A9AF5BCBE2707D68D784 /* DiagnosticsView.swift */; };
+		53BE431CA04A643117E29D63 /* PermissionsController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0373C5CD38E2BB36DE0B388D /* PermissionsController.swift */; };
+		54428BC3CFAD30B4715CC145 /* ScanController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B47451A2D714080C7BCFA300 /* ScanController.swift */; };
+		5892F2BAE4E6FF1D25062E33 /* KnowledgeSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE2B8F868C1740AF5915569F /* KnowledgeSection.swift */; };
+		5A85D7CB66EA81D092B3AFEC /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94E41AE68F56A73F6BCEF137 /* HistoryView.swift */; };
+		5C78E6DC6CF603E86E7F1FCE /* UninstallController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 017FD0A749264906FE71E6A5 /* UninstallController.swift */; };
+		651E1F4913943E6E25FB71A3 /* SnapshotAutomation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A343F5F6257E6F79E619E9C /* SnapshotAutomation.swift */; };
+		67769153F5769B107D0C2E71 /* ExplorerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A814596E61CBC6AFD9CAEB7E /* ExplorerView.swift */; };
+		698A1BE8AFFB43397F74FD6B /* SuggestionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E9661BC1173B3ED0AE15362 /* SuggestionsView.swift */; };
+		77250F43EB8AD0D4CDB08B99 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 136118AAB682AB7F2343D9B3 /* SettingsView.swift */; };
+		774EA4B852C78CD0EBCFE810 /* AppEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF4ABAA6D57A78E36E00CDDE /* AppEnvironment.swift */; };
+		7FF16BA17E8DFC077732E6B7 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 464B8825FA3423AB2C174C59 /* OnboardingView.swift */; };
+		81F8F5C868D9EA493B09E1BC /* OriginLensUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5FEC91FFA79DE0C8277F5E9 /* OriginLensUITests.swift */; };
+		838811EF111FDAC2C592D024 /* NodeInspectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C17DEA4CD2A077187A244B7C /* NodeInspectorView.swift */; };
+		868B27A4979963196DD5A2C1 /* WorkspaceServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CAFD95654B5648FB2A2178B /* WorkspaceServices.swift */; };
+		8D0BBC4BDA6AA3E6398B447A /* OriginLensPersistence in Frameworks */ = {isa = PBXBuildFile; productRef = 3B4A373E81D08254F0501D4F /* OriginLensPersistence */; };
+		AA1B20B43DC3FF3B61FD9183 /* InterfaceDefaults.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F491F83D412B399E71E2808 /* InterfaceDefaults.swift */; };
+		AC5F2DD09679C6A86C143332 /* KnowledgeSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48AC44C53A1D2F4552CFA73D /* KnowledgeSettings.swift */; };
+		AE5E21724F2CB8D237736F62 /* CleanupReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECF9724D2F10226A6B37760 /* CleanupReviewView.swift */; };
+		B1ED55426911273B7055CD3E /* NodeTableView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 048E76230FC83ABAD0F4B3AD /* NodeTableView.swift */; };
+		B218B7D5FF0820D51DC46BFA /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = A699B9B3456804D548EEF84A /* Localizable.xcstrings */; };
+		B9DF90A50B636F9CEA24E0B3 /* OriginLensClassification in Frameworks */ = {isa = PBXBuildFile; productRef = F42BA1A5B3F3BCC552859B7C /* OriginLensClassification */; };
+		C5EA74B5EB29DDBD26C33294 /* CleanupController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C24075051B0760847E4C56B6 /* CleanupController.swift */; };
+		C76CC16F311F90B73034AF51 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B93BC7B136A0F498E056E68 /* AppModel.swift */; };
+		D3FCF5AD5245ECFDB4EAFF2B /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 272CD44BE8AD96A5379EA928 /* AboutView.swift */; };
+		D6C3BBA078E84BD024FA9AE3 /* KnowledgeController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 962A552AE210FF381FF41923 /* KnowledgeController.swift */; };
+		D95A21B41D62A9124B90DC8C /* SuggestionsController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A6BD68C325BCD105D9C9071 /* SuggestionsController.swift */; };
+		DF1BB58D6F2B865A0191F68A /* DuplicatesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAA984B9F7F0D0D60572019D /* DuplicatesView.swift */; };
+		DFFEA780FB9863FBE65CBA01 /* OriginLensKnowledge in Frameworks */ = {isa = PBXBuildFile; productRef = 59180A0EDE370514D574352E /* OriginLensKnowledge */; };
+		EA77737D023E35A05109B3F0 /* OriginLensCore in Frameworks */ = {isa = PBXBuildFile; productRef = 70C6CB041748D4ECAE11F7B4 /* OriginLensCore */; };
+		F31034A4A6F091A1D37FD7B1 /* DuplicatesController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1F35321674E2321807A4183 /* DuplicatesController.swift */; };
+		F47F4DA89267F14BECFF17DA /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FB8026BCC8E3F7F5FA0D05F /* RootView.swift */; };
+		FB27AB176E4400BA66A72E48 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B4D002D0E2F09FCD50F9AD /* Assets.xcassets */; };
+		FC433AFB9FD7B59E4E3FE4C3 /* SettingsAndLinks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761272AEC6468AE3A43927B2 /* SettingsAndLinks.swift */; };
+		FEE42181E22D47B039DDA221 /* ShowcaseHome.swift in Sources */ = {isa = PBXBuildFile; fileRef = 574092B93C2B0F1494785B63 /* ShowcaseHome.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C45F5E52D34F8CB063CFC080 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E7516C4637FCF6299A518B2E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9E306CB0DA294AE9E77480F1;
+			remoteInfo = OriginLens;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		017FD0A749264906FE71E6A5 /* UninstallController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UninstallController.swift; sourceTree = "<group>"; };
+		0373C5CD38E2BB36DE0B388D /* PermissionsController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionsController.swift; sourceTree = "<group>"; };
+		048E76230FC83ABAD0F4B3AD /* NodeTableView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NodeTableView.swift; sourceTree = "<group>"; };
+		0B66F380FA0E4B3E59BCC82F /* Release.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Release.xcconfig; sourceTree = "<group>"; };
+		0E9661BC1173B3ED0AE15362 /* SuggestionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SuggestionsView.swift; sourceTree = "<group>"; };
+		136118AAB682AB7F2343D9B3 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		13B4D002D0E2F09FCD50F9AD /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1AA335991768417A2971F3D6 /* OriginLensApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OriginLensApp.swift; sourceTree = "<group>"; };
+		2533D592D0F9366DF670654E /* OriginLensKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = OriginLensKit; path = OriginLensKit; sourceTree = SOURCE_ROOT; };
+		25D47329B3B9073F8198AD28 /* ExplorerController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExplorerController.swift; sourceTree = "<group>"; };
+		272CD44BE8AD96A5379EA928 /* AboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutView.swift; sourceTree = "<group>"; };
+		2A6BD68C325BCD105D9C9071 /* SuggestionsController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SuggestionsController.swift; sourceTree = "<group>"; };
+		357603B33CE50F0CAC90585E /* UninstallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UninstallView.swift; sourceTree = "<group>"; };
+		3DB1248BE7A16C6BD5E479B3 /* DisplayPath.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisplayPath.swift; sourceTree = "<group>"; };
+		4358A111CCD277442642EC60 /* Debug.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Debug.xcconfig; sourceTree = "<group>"; };
+		464B8825FA3423AB2C174C59 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		48AC44C53A1D2F4552CFA73D /* KnowledgeSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KnowledgeSettings.swift; sourceTree = "<group>"; };
+		4EF1A9AF5BCBE2707D68D784 /* DiagnosticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagnosticsView.swift; sourceTree = "<group>"; };
+		4FB8026BCC8E3F7F5FA0D05F /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		54A24EE9221D43B99A6D38E9 /* AuditSnapshots.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuditSnapshots.swift; sourceTree = "<group>"; };
+		574092B93C2B0F1494785B63 /* ShowcaseHome.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShowcaseHome.swift; sourceTree = "<group>"; };
+		59D6266E019BEF9BB10AA846 /* CommunitySearchSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommunitySearchSheet.swift; sourceTree = "<group>"; };
+		6189CCB58246FC272CB1462B /* OriginLens.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OriginLens.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6E02D17C470902DE781886E4 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		6F491F83D412B399E71E2808 /* InterfaceDefaults.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InterfaceDefaults.swift; sourceTree = "<group>"; };
+		761272AEC6468AE3A43927B2 /* SettingsAndLinks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsAndLinks.swift; sourceTree = "<group>"; };
+		7CAFD95654B5648FB2A2178B /* WorkspaceServices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkspaceServices.swift; sourceTree = "<group>"; };
+		94E41AE68F56A73F6BCEF137 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		962A552AE210FF381FF41923 /* KnowledgeController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KnowledgeController.swift; sourceTree = "<group>"; };
+		9A343F5F6257E6F79E619E9C /* SnapshotAutomation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnapshotAutomation.swift; sourceTree = "<group>"; };
+		9B93BC7B136A0F498E056E68 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		A699B9B3456804D548EEF84A /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		A814596E61CBC6AFD9CAEB7E /* ExplorerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExplorerView.swift; sourceTree = "<group>"; };
+		A95D8E2C77238E54E1059AC7 /* StorageMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageMapView.swift; sourceTree = "<group>"; };
+		B1F35321674E2321807A4183 /* DuplicatesController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DuplicatesController.swift; sourceTree = "<group>"; };
+		B47451A2D714080C7BCFA300 /* ScanController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanController.swift; sourceTree = "<group>"; };
+		C17DEA4CD2A077187A244B7C /* NodeInspectorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NodeInspectorView.swift; sourceTree = "<group>"; };
+		C24075051B0760847E4C56B6 /* CleanupController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CleanupController.swift; sourceTree = "<group>"; };
+		CAA984B9F7F0D0D60572019D /* DuplicatesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DuplicatesView.swift; sourceTree = "<group>"; };
+		CE2B8F868C1740AF5915569F /* KnowledgeSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KnowledgeSection.swift; sourceTree = "<group>"; };
+		D35C516E80708984F1D4AB07 /* OverviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverviewView.swift; sourceTree = "<group>"; };
+		DECF9724D2F10226A6B37760 /* CleanupReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CleanupReviewView.swift; sourceTree = "<group>"; };
+		EF4ABAA6D57A78E36E00CDDE /* AppEnvironment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppEnvironment.swift; sourceTree = "<group>"; };
+		F13783C21FE7C15BA7EB0073 /* OriginLensUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = OriginLensUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F5FEC91FFA79DE0C8277F5E9 /* OriginLensUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OriginLensUITests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B201AB835AC76F628AC0A7C4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EA77737D023E35A05109B3F0 /* OriginLensCore in Frameworks */,
+				B9DF90A50B636F9CEA24E0B3 /* OriginLensClassification in Frameworks */,
+				DFFEA780FB9863FBE65CBA01 /* OriginLensKnowledge in Frameworks */,
+				041FBBE7E350C98A9585A624 /* OriginLensScanner in Frameworks */,
+				8D0BBC4BDA6AA3E6398B447A /* OriginLensPersistence in Frameworks */,
+				1EAC11E286953039C1B6D5AD /* OriginLensCleanup in Frameworks */,
+				4AAF38C90171E31BDFA9B67E /* OriginLensUninstall in Frameworks */,
+				29AF1B3D035EC26EBD868836 /* OriginLensTestSupport in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		00679CCAAC817FAAD2ABAF5D /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				464B8825FA3423AB2C174C59 /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		1C9CD8007C8B2A4536BEA36E /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				3DB1248BE7A16C6BD5E479B3 /* DisplayPath.swift */,
+				6E02D17C470902DE781886E4 /* Theme.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		1EAF5B0018A0A8D15CE73771 = {
+			isa = PBXGroup;
+			children = (
+				5B4C374D6BBB534FB62A4073 /* App */,
+				6ED242AF3A1627E9ECB48889 /* Config */,
+				36BC25DB86D00CBF888C35CF /* Packages */,
+				38FECC8836CB8157DF60A175 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2FFEAA8EBC0109C0FEFA1157 /* About */ = {
+			isa = PBXGroup;
+			children = (
+				272CD44BE8AD96A5379EA928 /* AboutView.swift */,
+			);
+			path = About;
+			sourceTree = "<group>";
+		};
+		3180A60B6BE359F52FEDD60E /* Overview */ = {
+			isa = PBXGroup;
+			children = (
+				D35C516E80708984F1D4AB07 /* OverviewView.swift */,
+			);
+			path = Overview;
+			sourceTree = "<group>";
+		};
+		36BC25DB86D00CBF888C35CF /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				2533D592D0F9366DF670654E /* OriginLensKit */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		38FECC8836CB8157DF60A175 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6189CCB58246FC272CB1462B /* OriginLens.app */,
+				F13783C21FE7C15BA7EB0073 /* OriginLensUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		41B8B0629388E3B56845DE78 /* Duplicates */ = {
+			isa = PBXGroup;
+			children = (
+				CAA984B9F7F0D0D60572019D /* DuplicatesView.swift */,
+			);
+			path = Duplicates;
+			sourceTree = "<group>";
+		};
+		5B4C374D6BBB534FB62A4073 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				C4364B99D9FC00F523727770 /* OriginLens */,
+				D2AD7A1D9C041D248C3914CE /* OriginLensUITests */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		670A2506C62BE4368B9FEF84 /* Diagnostics */ = {
+			isa = PBXGroup;
+			children = (
+				4EF1A9AF5BCBE2707D68D784 /* DiagnosticsView.swift */,
+			);
+			path = Diagnostics;
+			sourceTree = "<group>";
+		};
+		6B06F7D9A5871C111E31D0DC /* Uninstall */ = {
+			isa = PBXGroup;
+			children = (
+				357603B33CE50F0CAC90585E /* UninstallView.swift */,
+			);
+			path = Uninstall;
+			sourceTree = "<group>";
+		};
+		6D422461FF9FAC8CE2757C3D /* Suggestions */ = {
+			isa = PBXGroup;
+			children = (
+				0E9661BC1173B3ED0AE15362 /* SuggestionsView.swift */,
+			);
+			path = Suggestions;
+			sourceTree = "<group>";
+		};
+		6ED242AF3A1627E9ECB48889 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				4358A111CCD277442642EC60 /* Debug.xcconfig */,
+				0B66F380FA0E4B3E59BCC82F /* Release.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		73EE9E2FF11CDBDF05D2CC30 /* Environment */ = {
+			isa = PBXGroup;
+			children = (
+				EF4ABAA6D57A78E36E00CDDE /* AppEnvironment.swift */,
+				54A24EE9221D43B99A6D38E9 /* AuditSnapshots.swift */,
+				6F491F83D412B399E71E2808 /* InterfaceDefaults.swift */,
+				574092B93C2B0F1494785B63 /* ShowcaseHome.swift */,
+				9A343F5F6257E6F79E619E9C /* SnapshotAutomation.swift */,
+				7CAFD95654B5648FB2A2178B /* WorkspaceServices.swift */,
+			);
+			path = Environment;
+			sourceTree = "<group>";
+		};
+		768E40EF636AAA0660D49A0D /* State */ = {
+			isa = PBXGroup;
+			children = (
+				9B93BC7B136A0F498E056E68 /* AppModel.swift */,
+				C24075051B0760847E4C56B6 /* CleanupController.swift */,
+				B1F35321674E2321807A4183 /* DuplicatesController.swift */,
+				25D47329B3B9073F8198AD28 /* ExplorerController.swift */,
+				962A552AE210FF381FF41923 /* KnowledgeController.swift */,
+				0373C5CD38E2BB36DE0B388D /* PermissionsController.swift */,
+				B47451A2D714080C7BCFA300 /* ScanController.swift */,
+				761272AEC6468AE3A43927B2 /* SettingsAndLinks.swift */,
+				2A6BD68C325BCD105D9C9071 /* SuggestionsController.swift */,
+				017FD0A749264906FE71E6A5 /* UninstallController.swift */,
+			);
+			path = State;
+			sourceTree = "<group>";
+		};
+		7DFA86F953DF5FFBE44D456A /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A699B9B3456804D548EEF84A /* Localizable.xcstrings */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		7E1E60EC9B34341930B80CC6 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				2FFEAA8EBC0109C0FEFA1157 /* About */,
+				EA2FE5E8FF108012623555FD /* Cleanup */,
+				1C9CD8007C8B2A4536BEA36E /* Components */,
+				670A2506C62BE4368B9FEF84 /* Diagnostics */,
+				41B8B0629388E3B56845DE78 /* Duplicates */,
+				E731BD6B8900A242CA00DBE8 /* Explorer */,
+				9ADA0999763F12D5D5C18FD1 /* History */,
+				F6383DAE2414D932FC3199F0 /* Inspector */,
+				00679CCAAC817FAAD2ABAF5D /* Onboarding */,
+				3180A60B6BE359F52FEDD60E /* Overview */,
+				BA64138F654294B1213016EE /* Settings */,
+				6D422461FF9FAC8CE2757C3D /* Suggestions */,
+				6B06F7D9A5871C111E31D0DC /* Uninstall */,
+				4FB8026BCC8E3F7F5FA0D05F /* RootView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		9ADA0999763F12D5D5C18FD1 /* History */ = {
+			isa = PBXGroup;
+			children = (
+				94E41AE68F56A73F6BCEF137 /* HistoryView.swift */,
+			);
+			path = History;
+			sourceTree = "<group>";
+		};
+		BA64138F654294B1213016EE /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				48AC44C53A1D2F4552CFA73D /* KnowledgeSettings.swift */,
+				136118AAB682AB7F2343D9B3 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		C4364B99D9FC00F523727770 /* OriginLens */ = {
+			isa = PBXGroup;
+			children = (
+				73EE9E2FF11CDBDF05D2CC30 /* Environment */,
+				7DFA86F953DF5FFBE44D456A /* Resources */,
+				768E40EF636AAA0660D49A0D /* State */,
+				7E1E60EC9B34341930B80CC6 /* Views */,
+				13B4D002D0E2F09FCD50F9AD /* Assets.xcassets */,
+				1AA335991768417A2971F3D6 /* OriginLensApp.swift */,
+			);
+			path = OriginLens;
+			sourceTree = "<group>";
+		};
+		D2AD7A1D9C041D248C3914CE /* OriginLensUITests */ = {
+			isa = PBXGroup;
+			children = (
+				F5FEC91FFA79DE0C8277F5E9 /* OriginLensUITests.swift */,
+			);
+			path = OriginLensUITests;
+			sourceTree = "<group>";
+		};
+		E731BD6B8900A242CA00DBE8 /* Explorer */ = {
+			isa = PBXGroup;
+			children = (
+				A814596E61CBC6AFD9CAEB7E /* ExplorerView.swift */,
+				048E76230FC83ABAD0F4B3AD /* NodeTableView.swift */,
+				A95D8E2C77238E54E1059AC7 /* StorageMapView.swift */,
+			);
+			path = Explorer;
+			sourceTree = "<group>";
+		};
+		EA2FE5E8FF108012623555FD /* Cleanup */ = {
+			isa = PBXGroup;
+			children = (
+				DECF9724D2F10226A6B37760 /* CleanupReviewView.swift */,
+			);
+			path = Cleanup;
+			sourceTree = "<group>";
+		};
+		F6383DAE2414D932FC3199F0 /* Inspector */ = {
+			isa = PBXGroup;
+			children = (
+				59D6266E019BEF9BB10AA846 /* CommunitySearchSheet.swift */,
+				CE2B8F868C1740AF5915569F /* KnowledgeSection.swift */,
+				C17DEA4CD2A077187A244B7C /* NodeInspectorView.swift */,
+			);
+			path = Inspector;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1F47C0D0B3D473ED908E3EB8 /* OriginLensUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CF7AE26C17C5D9EA79EAAD82 /* Build configuration list for PBXNativeTarget "OriginLensUITests" */;
+			buildPhases = (
+				3C59193E57D340D7A37E00F2 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F0E56AC7EC75DB07CA505AD6 /* PBXTargetDependency */,
+			);
+			name = OriginLensUITests;
+			packageProductDependencies = (
+			);
+			productName = OriginLensUITests;
+			productReference = F13783C21FE7C15BA7EB0073 /* OriginLensUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		9E306CB0DA294AE9E77480F1 /* OriginLens */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6D241C00694413649F9A279E /* Build configuration list for PBXNativeTarget "OriginLens" */;
+			buildPhases = (
+				62904AA9673CBBF550D9E66A /* Sources */,
+				EF3C0B90A828D36B8E914A33 /* Resources */,
+				B201AB835AC76F628AC0A7C4 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OriginLens;
+			packageProductDependencies = (
+				70C6CB041748D4ECAE11F7B4 /* OriginLensCore */,
+				F42BA1A5B3F3BCC552859B7C /* OriginLensClassification */,
+				59180A0EDE370514D574352E /* OriginLensKnowledge */,
+				12F7D380321D435BA7BEEEA2 /* OriginLensScanner */,
+				3B4A373E81D08254F0501D4F /* OriginLensPersistence */,
+				25818779AAD10059FF39174D /* OriginLensCleanup */,
+				C8AA53FD34CD9A603F50CD05 /* OriginLensUninstall */,
+				43ED828574B516955EB3F313 /* OriginLensTestSupport */,
+			);
+			productName = OriginLens;
+			productReference = 6189CCB58246FC272CB1462B /* OriginLens.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E7516C4637FCF6299A518B2E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					1F47C0D0B3D473ED908E3EB8 = {
+						ProvisioningStyle = Manual;
+						TestTargetID = 9E306CB0DA294AE9E77480F1;
+					};
+					9E306CB0DA294AE9E77480F1 = {
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 7DD330B6031F574F3A5A38B0 /* Build configuration list for PBXProject "OriginLens" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 1EAF5B0018A0A8D15CE73771;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				842529B10B6071D8B132004D /* XCLocalSwiftPackageReference "OriginLensKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 38FECC8836CB8157DF60A175 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9E306CB0DA294AE9E77480F1 /* OriginLens */,
+				1F47C0D0B3D473ED908E3EB8 /* OriginLensUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		EF3C0B90A828D36B8E914A33 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FB27AB176E4400BA66A72E48 /* Assets.xcassets in Resources */,
+				B218B7D5FF0820D51DC46BFA /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3C59193E57D340D7A37E00F2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				81F8F5C868D9EA493B09E1BC /* OriginLensUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		62904AA9673CBBF550D9E66A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D3FCF5AD5245ECFDB4EAFF2B /* AboutView.swift in Sources */,
+				774EA4B852C78CD0EBCFE810 /* AppEnvironment.swift in Sources */,
+				C76CC16F311F90B73034AF51 /* AppModel.swift in Sources */,
+				29AB6C6FFA67E61995347B40 /* AuditSnapshots.swift in Sources */,
+				C5EA74B5EB29DDBD26C33294 /* CleanupController.swift in Sources */,
+				AE5E21724F2CB8D237736F62 /* CleanupReviewView.swift in Sources */,
+				41B60BC037B8D96FC9D825C0 /* CommunitySearchSheet.swift in Sources */,
+				4E5571C31C44F96F0781338B /* DiagnosticsView.swift in Sources */,
+				2893A2CD745352A773A60BA0 /* DisplayPath.swift in Sources */,
+				F31034A4A6F091A1D37FD7B1 /* DuplicatesController.swift in Sources */,
+				DF1BB58D6F2B865A0191F68A /* DuplicatesView.swift in Sources */,
+				427B8EA5EBB9A80DAE447BC2 /* ExplorerController.swift in Sources */,
+				67769153F5769B107D0C2E71 /* ExplorerView.swift in Sources */,
+				5A85D7CB66EA81D092B3AFEC /* HistoryView.swift in Sources */,
+				AA1B20B43DC3FF3B61FD9183 /* InterfaceDefaults.swift in Sources */,
+				D6C3BBA078E84BD024FA9AE3 /* KnowledgeController.swift in Sources */,
+				5892F2BAE4E6FF1D25062E33 /* KnowledgeSection.swift in Sources */,
+				AC5F2DD09679C6A86C143332 /* KnowledgeSettings.swift in Sources */,
+				838811EF111FDAC2C592D024 /* NodeInspectorView.swift in Sources */,
+				B1ED55426911273B7055CD3E /* NodeTableView.swift in Sources */,
+				7FF16BA17E8DFC077732E6B7 /* OnboardingView.swift in Sources */,
+				24BB2364E0897852BB1B44C3 /* OriginLensApp.swift in Sources */,
+				1FAA0CC3B0FFB91ECC4CE094 /* OverviewView.swift in Sources */,
+				53BE431CA04A643117E29D63 /* PermissionsController.swift in Sources */,
+				F47F4DA89267F14BECFF17DA /* RootView.swift in Sources */,
+				54428BC3CFAD30B4715CC145 /* ScanController.swift in Sources */,
+				FC433AFB9FD7B59E4E3FE4C3 /* SettingsAndLinks.swift in Sources */,
+				77250F43EB8AD0D4CDB08B99 /* SettingsView.swift in Sources */,
+				FEE42181E22D47B039DDA221 /* ShowcaseHome.swift in Sources */,
+				651E1F4913943E6E25FB71A3 /* SnapshotAutomation.swift in Sources */,
+				30CE950FBE02EDADF99D554A /* StorageMapView.swift in Sources */,
+				D95A21B41D62A9124B90DC8C /* SuggestionsController.swift in Sources */,
+				698A1BE8AFFB43397F74FD6B /* SuggestionsView.swift in Sources */,
+				19E092C15F2C5A2B472B9723 /* Theme.swift in Sources */,
+				5C78E6DC6CF603E86E7F1FCE /* UninstallController.swift in Sources */,
+				065BC3E57C5E58CF24105118 /* UninstallView.swift in Sources */,
+				868B27A4979963196DD5A2C1 /* WorkspaceServices.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F0E56AC7EC75DB07CA505AD6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9E306CB0DA294AE9E77480F1 /* OriginLens */;
+			targetProxy = C45F5E52D34F8CB063CFC080 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		061D93808B398AFFB7288DAE /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0B66F380FA0E4B3E59BCC82F /* Release.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		56F2B03D57C872C8FC514A47 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(ORIGINLENS_BUNDLE_IDENTIFIER).UITests";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = OriginLens;
+			};
+			name = Release;
+		};
+		60C1FDA8C4C225AC5ACC3766 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = App/OriginLens/OriginLens.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/OriginLens/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(ORIGINLENS_BUNDLE_IDENTIFIER)";
+				PRODUCT_NAME = OriginLens;
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+		B935E59A82D73F2CD660252B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = App/OriginLens/OriginLens.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/OriginLens/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(ORIGINLENS_BUNDLE_IDENTIFIER)";
+				PRODUCT_NAME = OriginLens;
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		CC41FD78EA0B7B82624769EF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(ORIGINLENS_BUNDLE_IDENTIFIER).UITests";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = OriginLens;
+			};
+			name = Debug;
+		};
+		D18E2EA861F43DAC645EA5AE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4358A111CCD277442642EC60 /* Debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6D241C00694413649F9A279E /* Build configuration list for PBXNativeTarget "OriginLens" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B935E59A82D73F2CD660252B /* Debug */,
+				60C1FDA8C4C225AC5ACC3766 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7DD330B6031F574F3A5A38B0 /* Build configuration list for PBXProject "OriginLens" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D18E2EA861F43DAC645EA5AE /* Debug */,
+				061D93808B398AFFB7288DAE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CF7AE26C17C5D9EA79EAAD82 /* Build configuration list for PBXNativeTarget "OriginLensUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CC41FD78EA0B7B82624769EF /* Debug */,
+				56F2B03D57C872C8FC514A47 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		842529B10B6071D8B132004D /* XCLocalSwiftPackageReference "OriginLensKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = OriginLensKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		12F7D380321D435BA7BEEEA2 /* OriginLensScanner */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = OriginLensScanner;
+		};
+		25818779AAD10059FF39174D /* OriginLensCleanup */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = OriginLensCleanup;
+		};
+		3B4A373E81D08254F0501D4F /* OriginLensPersistence */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = OriginLensPersistence;
+		};
+		43ED828574B516955EB3F313 /* OriginLensTestSupport */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = OriginLensTestSupport;
+		};
+		59180A0EDE370514D574352E /* OriginLensKnowledge */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = OriginLensKnowledge;
+		};
+		70C6CB041748D4ECAE11F7B4 /* OriginLensCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = OriginLensCore;
+		};
+		C8AA53FD34CD9A603F50CD05 /* OriginLensUninstall */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = OriginLensUninstall;
+		};
+		F42BA1A5B3F3BCC552859B7C /* OriginLensClassification */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = OriginLensClassification;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = E7516C4637FCF6299A518B2E /* Project object */;
+}

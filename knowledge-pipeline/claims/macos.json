@@ -1,0 +1,56 @@
+[
+  {
+    "key": "caches-folder-is-recreatable",
+    "statement": "macOS keeps this folder for data an app can build again by itself, and each app is expected to look after what it leaves there.",
+    "stance": "supports",
+    "sourceKeys": ["apple-file-system-guide"],
+    "reviewedBy": "project-maintainer",
+    "reviewedAt": "2026-09-27",
+    "notes": "Summary of Apple's description of Library/Caches."
+  },
+  {
+    "key": "application-support-is-app-data",
+    "statement": "Application Support holds the files an app needs to work apart from your documents, usually in a folder named after the app.",
+    "stance": "supports",
+    "sourceKeys": ["apple-file-system-guide"],
+    "reviewedBy": "project-maintainer",
+    "reviewedAt": "2026-09-27",
+    "notes": "Summary of Apple's description of Library/Application Support."
+  },
+  {
+    "key": "preferences-are-settings",
+    "statement": "Preferences holds the settings apps write through the system defaults, and Apple tells developers never to create files there by hand.",
+    "stance": "supports",
+    "sourceKeys": ["apple-file-system-guide"],
+    "reviewedBy": "project-maintainer",
+    "reviewedAt": "2026-09-27",
+    "notes": "Summary of Apple's description of Library/Preferences."
+  },
+  {
+    "key": "device-backups-live-here",
+    "statement": "Apple documents this folder as where a Mac keeps backups of an iPhone, iPad or iPod touch, which are managed from the Finder.",
+    "stance": "supports",
+    "sourceKeys": ["apple-device-backups"],
+    "reviewedBy": "project-maintainer",
+    "reviewedAt": "2026-09-27",
+    "notes": "Summary of Apple's support article."
+  },
+  {
+    "key": "photos-library-holds-your-pictures",
+    "statement": "Apple describes the photo library as where Photos stores and reads your pictures, kept in the Pictures folder unless you move it.",
+    "stance": "supports",
+    "sourceKeys": ["apple-photos-library-overview"],
+    "reviewedBy": "project-maintainer",
+    "reviewedAt": "2026-09-27",
+    "notes": "Summary of Apple's Photos guide."
+  },
+  {
+    "key": "derived-data-is-rebuilt",
+    "statement": "Developers on Apple's forums report that Xcode builds this folder again after it is removed: the project is re-indexed and rebuilt, which takes time but leaves source code untouched. They advise closing Xcode first.",
+    "stance": "supports",
+    "sourceKeys": ["apple-forums-derived-data-safety", "apple-forums-derived-data-location"],
+    "reviewedBy": "project-maintainer",
+    "reviewedAt": "2026-09-27",
+    "notes": "Two separate discussions; Apple's own documentation does not describe this folder, so this stays community evidence."
+  }
+]

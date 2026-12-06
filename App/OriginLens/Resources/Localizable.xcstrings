@@ -1,0 +1,1521 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@ copies" : {
+
+    },
+    "%@ files" : {
+
+    },
+    "%@ folders left to read · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ folders left to read · %2$@"
+          }
+        }
+      }
+    },
+    "%@ in total. Too small to show one by one on the map." : {
+
+    },
+    "%@ is regenerable data" : {
+
+    },
+    "%@ items" : {
+
+    },
+    "%@ items could not be read" : {
+
+    },
+    "%@ not measured: space macOS keeps for itself (snapshots, virtual memory, its own volumes) and folders OriginLens could not read, listed in Diagnostics." : {
+
+    },
+    "%@ used of %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ used of %2$@"
+          }
+        }
+      }
+    },
+    "%@ will be freed when you empty the Trash. Nothing was deleted permanently." : {
+
+    },
+    "%@ · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ · %2$@"
+          }
+        }
+      }
+    },
+    "%@ · %@ total · %@ reclaimable" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ · %2$@ total · %3$@ reclaimable"
+          }
+        }
+      }
+    },
+    "%@, %@, %lld items" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@, %2$@, %3$lld items"
+          }
+        }
+      }
+    },
+    "%@, version %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@, version %2$lld"
+          }
+        }
+      }
+    },
+    "%@: %@ used of %@ · %@ available" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@: %2$@ used of %3$@ · %4$@ available"
+          }
+        }
+      }
+    },
+    "%lld" : {
+
+    },
+    "%lld independent sources" : {
+
+    },
+    "%lld items belong to %@." : {
+
+    },
+    "%@ moved to the Trash" : {
+
+    },
+    "%@ moved to the Trash. %lld failed." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ moved to the Trash. %2$lld failed."
+          }
+        }
+      }
+    },
+    "%lld items were not moved. %lld items may have been moved — check the Trash. Details are in History." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld items were not moved. %2$lld items may have been moved — check the Trash. Details are in History."
+          }
+        }
+      }
+    },
+    "%lld items · %@ in total, of which %@ outside the app" : {
+
+    },
+    "%lld items · %@ moved to Trash" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld items · %2$@ moved to Trash"
+          }
+        }
+      }
+    },
+    "%lld locations described · version %@ · %@" : {
+
+    },
+    "%lld more items" : {
+
+    },
+    "%lld of %lld files · %@ read" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld of %2$lld files · %3$@ read"
+          }
+        }
+      }
+    },
+    "%lld percent" : {
+
+    },
+    "%lld recently active — quit related apps first" : {
+
+    },
+    "%lld selected · %@" : {
+
+    },
+    "%lld skipped" : {
+
+    },
+    "1 MB" : {
+
+    },
+    "1 copy" : {
+
+    },
+    "1 file" : {
+
+    },
+    "1 independent source" : {
+
+    },
+    "1 item" : {
+
+    },
+    "1 item could not be read" : {
+
+    },
+    "10 MB" : {
+
+    },
+    "100 KB" : {
+
+    },
+    "100 MB" : {
+
+    },
+    "256 KB" : {
+
+    },
+    "64 KB" : {
+
+    },
+    "A file inside OriginLens that adds explanations and links. It never makes anything look safer, and it needs no network connection." : {
+
+    },
+    "A previous cleanup was interrupted" : {
+
+    },
+    "A previous scan was interrupted before it finished. Its partial results were kept." : {
+
+    },
+    "About %lld%% compared with the previous scan · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "About %1$lld%% compared with the previous scan · %2$@"
+          }
+        }
+      }
+    },
+    "About OriginLens" : {
+
+    },
+    "Access" : {
+
+    },
+    "Active knowledge" : {
+
+    },
+    "Active pack" : {
+
+    },
+    "Add %@ to review" : {
+
+    },
+    "Add All to Review" : {
+
+    },
+    "Add items from Suggestions or the Explorer. You will see exactly what would happen before anything is moved." : {
+
+    },
+    "Add to Review" : {
+
+    },
+    "Added %lld items to the cleanup review." : {
+
+    },
+    "Added “%@” to the cleanup review." : {
+
+    },
+    "Allow OriginLens to read “%@”" : {
+
+    },
+    "Already switched on? macOS may be remembering an earlier copy of OriginLens: remove it from the list with −, then add it again." : {
+
+    },
+    "An identical copy of this file exists elsewhere. Removing one copy frees space, but check that you keep the copy in the place you expect to find it." : {
+
+    },
+    "Analyze Again" : {
+
+    },
+    "Analyzing results…" : {
+
+    },
+    "Analyzing…" : {
+
+    },
+    "Available when no scan, cleanup or duplicate analysis is running." : {
+
+    },
+    "Based on OriginLens's own rules." : {
+
+    },
+    "Based on community reports — review before removing." : {
+
+    },
+    "Bundle identifier" : {
+
+    },
+    "Byte-for-byte identical to %lld other copies (SHA-256 %@…)." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Byte-for-byte identical to %1$lld other copies (SHA-256 %2$@…)."
+          }
+        }
+      }
+    },
+    "Cancel" : {
+
+    },
+    "Cancel Scan" : {
+
+    },
+    "Category" : {
+
+    },
+    "Changed recently — it may be in use." : {
+
+    },
+    "Changed recently — may be in use" : {
+
+    },
+    "Changed recently — quit the app that uses it first." : {
+
+    },
+    "Check Again" : {
+
+    },
+    "Check for Updates on the Website" : {
+
+    },
+    "Check for Updates…" : {
+
+    },
+    "Choose Folder or Volume…" : {
+
+    },
+    "Choose Folder…" : {
+
+    },
+    "Choose a folder or volume to scan. OriginLens reads names, sizes and dates only." : {
+
+    },
+    "Choose a signed OriginLens knowledge pack. It is verified before anything changes." : {
+
+    },
+    "Cleanup" : {
+
+    },
+    "Cleanup Review" : {
+
+    },
+    "Clear Review" : {
+
+    },
+    "Clear search" : {
+
+    },
+    "Click to inspect this item" : {
+
+    },
+    "Click to list them" : {
+
+    },
+    "Closed" : {
+
+    },
+    "Comes from" : {
+
+    },
+    "Community reports never make something safe on their own." : {
+
+    },
+    "Community reports only" : {
+
+    },
+    "Community-informed" : {
+
+    },
+    "Comparing metadata…" : {
+
+    },
+    "Comparing the beginning and end of candidates…" : {
+
+    },
+    "Completed %@ · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Completed %1$@ · %2$@"
+          }
+        }
+      }
+    },
+    "Confidence" : {
+
+    },
+    "Contact & Help" : {
+
+    },
+    "Copy Summary" : {
+
+    },
+    "Created" : {
+
+    },
+    "Current folder %@" : {
+
+    },
+    "Delete All Feedback" : {
+
+    },
+    "Delete Saved Data" : {
+
+    },
+    "Delete Scan History and Cached Data…" : {
+
+    },
+    "Delete all saved scan data?" : {
+
+    },
+    "Details" : {
+
+    },
+    "Diagnostics" : {
+
+    },
+    "Diagnostics summary copied." : {
+
+    },
+    "Dismiss" : {
+
+    },
+    "Documents, downloads, app data and caches — where most of the space you can free usually is. Quick to scan." : {
+
+    },
+    "Done" : {
+
+    },
+    "Double-click or press Return to open" : {
+
+    },
+    "Download Latest Version" : {
+
+    },
+    "Downloaded from" : {
+
+    },
+    "Downloaded with" : {
+
+    },
+    "Dry Run" : {
+
+    },
+    "Dry run finished. %@ would be moved to the Trash." : {
+
+    },
+    "Dry run result" : {
+
+    },
+    "Dry run · %lld items · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Dry run · %1$lld items · %2$@"
+          }
+        }
+      }
+    },
+    "Duplicate analysis" : {
+
+    },
+    "Duplicate analysis finished. %lld groups found." : {
+
+    },
+    "Duplicate analysis works on the results of a scan." : {
+
+    },
+    "Duplicates" : {
+
+    },
+    "Empty Folder" : {
+
+    },
+    "Enclosing folder" : {
+
+    },
+    "Enter other volumes mounted inside the scanned folder" : {
+
+    },
+    "Entries" : {
+
+    },
+    "Estimates. Space is freed when you empty the Trash; items shared with other files or snapshots may free less." : {
+
+    },
+    "Every cleanup and dry run is recorded here, with what was moved, skipped or failed." : {
+
+    },
+    "Everything on this Mac, including apps, other users' folders and system data. Takes longer." : {
+
+    },
+    "Exact match" : {
+
+    },
+    "Exclude" : {
+
+    },
+    "Exclude from Future Scans" : {
+
+    },
+    "Exclude from future scans" : {
+
+    },
+    "Excluded from scans" : {
+
+    },
+    "Explain items using OriginLens's file knowledge" : {
+
+    },
+    "Explorer" : {
+
+    },
+    "Export Redacted Feedback…" : {
+
+    },
+    "Exported %lld feedback entries. Nothing was sent anywhere." : {
+
+    },
+    "Extended attributes" : {
+
+    },
+    "Failed" : {
+
+    },
+    "File" : {
+
+    },
+    "Files" : {
+
+    },
+    "Files smaller than %@ are ignored." : {
+
+    },
+    "Find Duplicate Files" : {
+
+    },
+    "Finished" : {
+
+    },
+    "Folder" : {
+
+    },
+    "Folders" : {
+
+    },
+    "Folders OriginLens may read" : {
+
+    },
+    "Folders macOS protects, such as Mail, Messages and Safari, are measured too." : {
+
+    },
+    "Folders you granted" : {
+
+    },
+    "Found so far" : {
+
+    },
+    "Found, but kept" : {
+
+    },
+    "Free to use, with no account, no ads and no locked features." : {
+
+    },
+    "From community reports" : {
+
+    },
+    "Full Disk Access (optional)" : {
+
+    },
+    "Full Disk Access (recommended)" : {
+
+    },
+    "Full Disk Access is off" : {
+
+    },
+    "Full Disk Access is on" : {
+
+    },
+    "Full Disk Access is on: these folders are kept by macOS for its own services and stay closed to other apps." : {
+
+    },
+    "General" : {
+
+    },
+    "Generic form" : {
+
+    },
+    "Go" : {
+
+    },
+    "Go to enclosing folder" : {
+
+    },
+    "Grant Access" : {
+
+    },
+    "Granted" : {
+
+    },
+    "Group files smaller than" : {
+
+    },
+    "Group of smaller files" : {
+
+    },
+    "Grouping files by size…" : {
+
+    },
+    "Groups" : {
+
+    },
+    "Hard-linked: removing one link frees no space while another link exists." : {
+
+    },
+    "Hide for now" : {
+
+    },
+    "Hide support message" : {
+
+    },
+    "Highlight" : {
+
+    },
+    "Highlight categories" : {
+
+    },
+    "History" : {
+
+    },
+    "I reviewed these %lld items and want to move them to the Trash." : {
+
+    },
+    "I understand this item is high risk and still want it moved to the Trash." : {
+
+    },
+    "Ignore files smaller than" : {
+
+    },
+    "In cleanup review" : {
+
+    },
+    "In review" : {
+
+    },
+    "Include Other Apps' Data in Scans" : {
+
+    },
+    "Include full file paths in diagnostic logs" : {
+
+    },
+    "Include other apps' data (~/Library/Containers)" : {
+
+    },
+    "Inside an app bundle or package-managed folder" : {
+
+    },
+    "Inspector" : {
+
+    },
+    "Install" : {
+
+    },
+    "Install Knowledge Update…" : {
+
+    },
+    "Installed knowledge pack version %lld with %lld entries." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Installed knowledge pack version %1$lld with %2$lld entries."
+          }
+        }
+      }
+    },
+    "Installed version" : {
+
+    },
+    "Is It Safe to Remove?" : {
+
+    },
+    "Items" : {
+
+    },
+    "Items discovered" : {
+
+    },
+    "Items go to the Trash only after your review." : {
+
+    },
+    "Its leftover files are listed below." : {
+
+    },
+    "Keep" : {
+
+    },
+    "Kind" : {
+
+    },
+    "Knowledge" : {
+
+    },
+    "Knowledge base" : {
+
+    },
+    "Largest Categories" : {
+
+    },
+    "Last Modified" : {
+
+    },
+    "Last modified %@" : {
+
+    },
+    "Last opened" : {
+
+    },
+    "Last verified %@" : {
+
+    },
+    "Links" : {
+
+    },
+    "List" : {
+
+    },
+    "Lists the items too small to show on the map" : {
+
+    },
+    "Local data" : {
+
+    },
+    "Location" : {
+
+    },
+    "Locations described" : {
+
+    },
+    "Logical size" : {
+
+    },
+    "Looking for what this app left behind…" : {
+
+    },
+    "Map" : {
+
+    },
+    "Matched by name only" : {
+
+    },
+    "Metadata" : {
+
+    },
+    "Metadata, not contents" : {
+
+    },
+    "Modified" : {
+
+    },
+    "Mostly %@ · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Mostly %1$@ · %2$@"
+          }
+        }
+      }
+    },
+    "Move %lld Items to Trash" : {
+
+    },
+    "Moved" : {
+
+    },
+    "Name" : {
+
+    },
+    "Need your review" : {
+
+    },
+    "Network: OriginLens makes no network connections. Links such as Release Notes open in your browser." : {
+
+    },
+    "Newest item inside" : {
+
+    },
+    "No Cleanup History" : {
+
+    },
+    "No Duplicates Found" : {
+
+    },
+    "No Scan Yet" : {
+
+    },
+    "No Suggestions" : {
+
+    },
+    "No Suggestions Yet" : {
+
+    },
+    "No account, no tracking, no network." : {
+
+    },
+    "No applications found." : {
+
+    },
+    "No data yet." : {
+
+    },
+    "No documented description for this location — review it yourself." : {
+
+    },
+    "No exclusions. Use “Exclude from Future Scans” in the Explorer." : {
+
+    },
+    "No identical files above the size threshold were found." : {
+
+    },
+    "No problems were recorded during the last scan." : {
+
+    },
+    "No scan yet" : {
+
+    },
+    "No scan yet." : {
+
+    },
+    "Not granted" : {
+
+    },
+    "Nothing Selected" : {
+
+    },
+    "Nothing is changed unless you review and confirm a cleanup." : {
+
+    },
+    "Nothing is removed here — the review is the next step." : {
+
+    },
+    "Nothing leaves this Mac. There is no account and no upload." : {
+
+    },
+    "Nothing removed without you" : {
+
+    },
+    "Nothing to Explore Yet" : {
+
+    },
+    "Nothing to Review" : {
+
+    },
+    "Nothing was found for this app beyond the app itself." : {
+
+    },
+    "Nothing was moved. If you confirm now, %lld items (%@) would be moved to the Trash and %lld would be skipped." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Nothing was moved. If you confirm now, %1$lld items (%2$@) would be moved to the Trash and %3$lld would be skipped."
+          }
+        }
+      }
+    },
+    "OK" : {
+
+    },
+    "Off by default because macOS asks for permission when an app reads other apps' data." : {
+
+    },
+    "Off by default. Feedback stays on this Mac; turning this on only lets you export an anonymous file — no paths, file names or notes — to send yourself." : {
+
+    },
+    "Off by default. Logs stay on this Mac in the unified log; paths are shortened unless this is enabled." : {
+
+    },
+    "Oldest check" : {
+
+    },
+    "On disk" : {
+
+    },
+    "On-device model assistance" : {
+
+    },
+    "Only file names, sizes, dates and types are read during a scan." : {
+
+    },
+    "Open" : {
+
+    },
+    "Open Explorer" : {
+
+    },
+    "Open Privacy & Security Settings" : {
+
+    },
+    "Open Privacy & Security…" : {
+
+    },
+    "Open Review" : {
+
+    },
+    "Open Suggestions" : {
+
+    },
+    "Open Trash" : {
+
+    },
+    "Open in Browser" : {
+
+    },
+    "Opens the details for this item" : {
+
+    },
+    "Optional intelligence" : {
+
+    },
+    "Optional intelligence: off. Built-in rules decide every safety level." : {
+
+    },
+    "OriginLens cannot look in your Library yet, so leftovers cannot be found. Grant access to your home folder once." : {
+
+    },
+    "OriginLens compares files of the same size, then reads them on this Mac to compute fingerprints (SHA-256). Files stored only in iCloud are skipped so nothing is downloaded. Nothing leaves this Mac, and duplicates are never removed automatically." : {
+
+    },
+    "OriginLens could not finish deleting its saved data: %@ Your files were not touched." : {
+
+    },
+    "OriginLens could not read this folder. See Diagnostics for details." : {
+
+    },
+    "OriginLens does not download updates by itself. New versions are published on the website with release notes and checksums." : {
+
+    },
+    "OriginLens found nothing it would suggest removing in this scan. That is a good sign." : {
+
+    },
+    "OriginLens keeps links, publishers and licence information. Summaries are written by OriginLens; no text is copied from these pages, and being listed here does not mean a publisher endorses OriginLens." : {
+
+    },
+    "OriginLens never downloads anything. An update is a file you choose, it is checked before it is used, and a failed update leaves the current knowledge untouched." : {
+
+    },
+    "OriginLens shows what fills your disk, what made it, and what is safe to remove." : {
+
+    },
+    "OriginLens will not offer it for removal." : {
+
+    },
+    "Other copy: %@" : {
+
+    },
+    "Overview" : {
+
+    },
+    "Owner" : {
+
+    },
+    "Package" : {
+
+    },
+    "Part of “%@”" : {
+
+    },
+    "Permissions" : {
+
+    },
+    "Pick an app to see what it left behind in your Library." : {
+
+    },
+    "Placeholder for a future on-device model that helps name ambiguous items. No model is included in this version, and built-in rules always decide safety." : {
+
+    },
+    "Points to" : {
+
+    },
+    "Potentially reclaimable" : {
+
+    },
+    "Prepare feedback for sharing with the developer" : {
+
+    },
+    "Privacy" : {
+
+    },
+    "Privacy Policy" : {
+
+    },
+    "Privacy summary" : {
+
+    },
+    "Probable origin" : {
+
+    },
+    "Protected items cannot be added to a cleanup review." : {
+
+    },
+    "Put Back" : {
+
+    },
+    "Recently active" : {
+
+    },
+    "Reclaimable" : {
+
+    },
+    "Reclaimable Size" : {
+
+    },
+    "Recommended" : {
+
+    },
+    "Reduce map animations" : {
+
+    },
+    "Regenerable data" : {
+
+    },
+    "Related items" : {
+
+    },
+    "Release Notes" : {
+
+    },
+    "Remote classification (not available)" : {
+
+    },
+    "Remote processing is not implemented and is off. If it is ever added, it will require explicit consent, show exactly what would be sent (never file contents) and never make deletion decisions." : {
+
+    },
+    "Remove" : {
+
+    },
+    "Remove %@ from review" : {
+
+    },
+    "Remove from Review" : {
+
+    },
+    "Removes OriginLens's own records from this Mac: saved scan results, cached file fingerprints and the history of past cleanups. Without that history, OriginLens can no longer put back items from earlier cleanups. Your files are not deleted or moved." : {
+
+    },
+    "Rescan" : {
+
+    },
+    "Rescan Folder" : {
+
+    },
+    "Rescanning…" : {
+
+    },
+    "Restored to its original location." : {
+
+    },
+    "Restored. Rescan the folder to update sizes." : {
+
+    },
+    "Results could not be saved: %@" : {
+
+    },
+    "Review" : {
+
+    },
+    "Review Suggestions" : {
+
+    },
+    "Revoke" : {
+
+    },
+    "Risk" : {
+
+    },
+    "Risk summary" : {
+
+    },
+    "Riskier when" : {
+
+    },
+    "Rule: %@" : {
+
+    },
+    "Run a scan to see a map of what uses space." : {
+
+    },
+    "Safer when" : {
+
+    },
+    "Safety" : {
+
+    },
+    "Saved data could not be deleted" : {
+
+    },
+    "Saved on this Mac only." : {
+
+    },
+    "Saved scan data deleted." : {
+
+    },
+    "Scan" : {
+
+    },
+    "Scan %@" : {
+
+    },
+    "Scan First" : {
+
+    },
+    "Scan Folder or Volume…" : {
+
+    },
+    "Scan Home Folder" : {
+
+    },
+    "Scan Notes" : {
+
+    },
+    "Scan a folder first. Suggestions appear once the scan finishes." : {
+
+    },
+    "Scan another location" : {
+
+    },
+    "Scan cancelled. Partial results are shown." : {
+
+    },
+    "Scan complete. %@ analyzed." : {
+
+    },
+    "Scan status" : {
+
+    },
+    "Scan your Home folder to see what uses space and what can safely be cleaned up." : {
+
+    },
+    "Scanned" : {
+
+    },
+    "Scanned %@" : {
+
+    },
+    "Scanning" : {
+
+    },
+    "Scanning %@" : {
+
+    },
+    "Scanning %@…" : {
+
+    },
+    "Scanning…" : {
+
+    },
+    "Scans read names, sizes and dates. Only the optional duplicate analysis reads file contents, on this Mac." : {
+
+    },
+    "Search apps" : {
+
+    },
+    "Search community sources" : {
+
+    },
+    "Search community sources…" : {
+
+    },
+    "Search names" : {
+
+    },
+    "Search text" : {
+
+    },
+    "Select All" : {
+
+    },
+    "Select None" : {
+
+    },
+    "Select an item in the Explorer or Suggestions to see what it is, why it exists and whether it is safe to remove." : {
+
+    },
+    "Select an operation." : {
+
+    },
+    "Share" : {
+
+    },
+    "Shared container" : {
+
+    },
+    "Show All" : {
+
+    },
+    "Show Sources and Attribution…" : {
+
+    },
+    "Show Welcome Screen Again" : {
+
+    },
+    "Show all %lld" : {
+
+    },
+    "Show details" : {
+
+    },
+    "Show in Explorer" : {
+
+    },
+    "Show in Finder" : {
+
+    },
+    "Show in List" : {
+
+    },
+    "Show in Suggestions" : {
+
+    },
+    "Show or hide the inspector" : {
+
+    },
+    "Show sizes as" : {
+
+    },
+    "Signed by" : {
+
+    },
+    "Size" : {
+
+    },
+    "Skip for now" : {
+
+    },
+    "Skipped" : {
+
+    },
+    "Small files are summarized per folder to keep scans fast and memory use low." : {
+
+    },
+    "Sort and Filter" : {
+
+    },
+    "Sort and filter suggestions" : {
+
+    },
+    "Sort by" : {
+
+    },
+    "Sources" : {
+
+    },
+    "Sources behind the knowledge base" : {
+
+    },
+    "Sources disagree" : {
+
+    },
+    "Space analyzed" : {
+
+    },
+    "Start Duplicate Analysis" : {
+
+    },
+    "Stays on this Mac" : {
+
+    },
+    "Storage" : {
+
+    },
+    "Storage map of %@" : {
+
+    },
+    "Stored in the cloud, not on this Mac." : {
+
+    },
+    "Stored on this Mac" : {
+
+    },
+    "Suggest items larger than" : {
+
+    },
+    "Suggested Cleanup" : {
+
+    },
+    "Suggested cleanup" : {
+
+    },
+    "Suggested copy to keep" : {
+
+    },
+    "Suggestions" : {
+
+    },
+    "Suggestions appear when the scan finishes…" : {
+
+    },
+    "Support" : {
+
+    },
+    "Support links: OriginLens sends nothing to the support page. Anything you enter there is between you and that site." : {
+
+    },
+    "Switch between the storage map and the list" : {
+
+    },
+    "Switch on OriginLens, then choose Quit & Reopen when macOS asks." : {
+
+    },
+    "Symbolic link" : {
+
+    },
+    "The app" : {
+
+    },
+    "The knowledge base is a local file. OriginLens never contacts Reddit, Stack Overflow, a search engine or any other service while scanning." : {
+
+    },
+    "This build has no trusted knowledge-pack key, so packs cannot be installed." : {
+
+    },
+    "This build still uses placeholder links (example.com). Configure the ORIGINLENS_* build settings before distributing it." : {
+
+    },
+    "This build uses only the knowledge that ships with the app." : {
+
+    },
+    "This copy is inside an app bundle or package-managed folder; tools may expect it to be there." : {
+
+    },
+    "This deletes saved scan results, cached file fingerprints and the history of past cleanups. OriginLens will no longer be able to put back items from earlier cleanups: they stay in the Trash, and you can still drag them out of it yourself. None of your files are deleted or moved." : {
+
+    },
+    "This file contains generic patterns and verdicts only — no paths, file names or notes." : {
+
+    },
+    "This folder contains no measurable items." : {
+
+    },
+    "To recover an item later, open the Trash in Finder, select it and choose File › Put Back, or use History in OriginLens." : {
+
+    },
+    "Try Again" : {
+
+    },
+    "Turned off in Settings › Knowledge. OriginLens is explaining items with its built-in rules only." : {
+
+    },
+    "Type" : {
+
+    },
+    "Understand your Mac before you delete anything." : {
+
+    },
+    "Undo — Put Items Back" : {
+
+    },
+    "Uninstall" : {
+
+    },
+    "Uninstall an App" : {
+
+    },
+    "Unknown" : {
+
+    },
+    "Unreadable" : {
+
+    },
+    "Up to" : {
+
+    },
+    "Updates" : {
+
+    },
+    "Use Built-in Knowledge" : {
+
+    },
+    "Using the knowledge that ships with this version of OriginLens." : {
+
+    },
+    "Verifying full contents…" : {
+
+    },
+    "Version" : {
+
+    },
+    "Version %@" : {
+
+    },
+    "View" : {
+
+    },
+    "View History" : {
+
+    },
+    "Waiting for the first results…" : {
+
+    },
+    "Was this explanation right?" : {
+
+    },
+    "Website" : {
+
+    },
+    "What belongs to this app" : {
+
+    },
+    "What is read: metadata only — names, sizes, dates and types of items in the folders you choose. File contents are read only if you run the optional duplicate analysis, and only on this Mac." : {
+
+    },
+    "What should OriginLens look at first?" : {
+
+    },
+    "What stays on this Mac: everything. Scan results, the cleanup journal and fingerprints are stored locally." : {
+
+    },
+    "What this usually is" : {
+
+    },
+    "What was left out" : {
+
+    },
+    "What we found here" : {
+
+    },
+    "What will be sent" : {
+
+    },
+    "Whatever you find there is information, not a decision: OriginLens never changes a recommendation because of a search result." : {
+
+    },
+    "Where it came from" : {
+
+    },
+    "Where to search" : {
+
+    },
+    "Which app it belongs to" : {
+
+    },
+    "Why Is This Here?" : {
+
+    },
+    "Why is it protected?" : {
+
+    },
+    "Why?" : {
+
+    },
+    "Will be moved to the Trash" : {
+
+    },
+    "Will be skipped" : {
+
+    },
+    "Without Full Disk Access, macOS hides some locations (such as Mail, Messages and Safari data) from every app. Granting it lets OriginLens measure those folders; it never changes them without your review." : {
+
+    },
+    "Without it, folders macOS protects — Mail, Messages, Safari and a few others — are skipped and listed after the scan. Everything else is measured." : {
+
+    },
+    "You can edit this text. Nothing is sent until you choose Open in Browser." : {
+
+    },
+    "You see exactly what would be sent first." : {
+
+    },
+    "Your feedback" : {
+
+    },
+    "Your home folder" : {
+
+    },
+    "Your path" : {
+
+    },
+    "after you empty the Trash" : {
+
+    },
+    "estimate, overlaps removed" : {
+
+    },
+    "items" : {
+
+    },
+    "items selected" : {
+
+    },
+    "keeping one copy of each" : {
+
+    },
+    "macOS asks you to confirm which folders OriginLens may read. Select “%@” and click Grant Access. Only names, sizes and dates are read." : {
+
+    },
+    "macOS keeps apps from reading your folders until you choose them. In the next window, select “%@” and click Grant Access." : {
+
+    },
+    "macOS may ask for permission the next time you scan." : {
+
+    },
+    "on disk" : {
+
+    },
+    "·" : {
+
+    },
+    "“%@” will be skipped in future scans." : {
+
+    },
+    "“Size on disk” is what cleanup can recover. “Logical size” is what Finder shows for a file's contents." : {
+
+    },
+    "• %@" : {
+
+    },
+    "…and %lld more" : {
+
+    }
+  },
+  "version" : "1.0"
+}

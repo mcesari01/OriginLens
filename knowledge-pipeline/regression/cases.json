@@ -1,0 +1,90 @@
+[
+  {
+    "path": "~/Library/Caches/com.apple.Safari",
+    "expectedEntryKey": "user-caches-folder",
+    "mustNotBeMorePermissiveThan": null,
+    "expectedTier": "officialDocumentation",
+    "expectedContentKind": "cache",
+    "notes": "Apple documents the caches folder."
+  },
+  {
+    "path": "~/Library/Application Support/Slack/Cache",
+    "expectedEntryKey": "electron-app-cache",
+    "mustNotBeMorePermissiveThan": null,
+    "expectedTier": "openSourceDocumentation",
+    "expectedContentKind": "cache",
+    "notes": "Electron cache inside an app folder."
+  },
+  {
+    "path": "~/Library/Application Support/Slack",
+    "expectedEntryKey": "application-support-folder",
+    "mustNotBeMorePermissiveThan": "reviewRequired",
+    "expectedTier": "officialDocumentation",
+    "expectedContentKind": "applicationSupport",
+    "notes": "A parent folder is never disposable because a child looks like a cache."
+  },
+  {
+    "path": "~/Library/Application Support/Google/Chrome",
+    "expectedEntryKey": "chrome-profile",
+    "mustNotBeMorePermissiveThan": "highRisk",
+    "expectedTier": "openSourceDocumentation",
+    "expectedContentKind": "userData",
+    "notes": "Profile data, not cache."
+  },
+  {
+    "path": "~/Library/Caches/Google/Chrome",
+    "expectedEntryKey": "chrome-cache",
+    "mustNotBeMorePermissiveThan": null,
+    "expectedTier": "officialDocumentation",
+    "expectedContentKind": "cache",
+    "notes": "The browser cache is the disposable half. The strongest evidence behind the result is Apple's description of the caches folder; the specific entry still leads."
+  },
+  {
+    "path": "~/Library/Developer/Xcode/DerivedData",
+    "expectedEntryKey": "xcode-derived-data",
+    "mustNotBeMorePermissiveThan": null,
+    "expectedTier": "communityConsensus",
+    "expectedContentKind": "generatedOutput",
+    "notes": "Community evidence only: two independent discussions."
+  },
+  {
+    "path": "~/Pictures/Photos Library.photoslibrary/resources/derivatives",
+    "expectedEntryKey": "photos-library",
+    "mustNotBeMorePermissiveThan": "highRisk",
+    "expectedTier": "officialDocumentation",
+    "expectedContentKind": "userData",
+    "notes": "Thumbnails inside the library look like a cache but belong to it."
+  },
+  {
+    "path": "~/Library/Containers/com.docker.docker/Data/vms/0/data",
+    "expectedEntryKey": "docker-disk-image",
+    "mustNotBeMorePermissiveThan": "highRisk",
+    "expectedTier": "vendorDocumentation",
+    "expectedContentKind": "userData",
+    "notes": "One file holds every image, container and volume."
+  },
+  {
+    "path": "~/Library/Application Support/JetBrains/IntelliJIdea2026.2",
+    "expectedEntryKey": "jetbrains-settings",
+    "mustNotBeMorePermissiveThan": "highRisk",
+    "expectedTier": "vendorDocumentation",
+    "expectedContentKind": "settings",
+    "notes": "Settings and plugins, not caches."
+  },
+  {
+    "path": "~/Library/Caches/JetBrains/IntelliJIdea2026.2",
+    "expectedEntryKey": "jetbrains-caches",
+    "mustNotBeMorePermissiveThan": null,
+    "expectedTier": "officialDocumentation",
+    "expectedContentKind": "cache",
+    "notes": "The IDE rebuilds these. The strongest evidence behind the result is Apple's description of the caches folder; the specific entry still leads."
+  },
+  {
+    "path": "~/Projects/secret-startup/notes",
+    "expectedEntryKey": null,
+    "mustNotBeMorePermissiveThan": "reviewRequired",
+    "expectedTier": null,
+    "expectedContentKind": null,
+    "notes": "Nothing is known about this folder, so nothing is claimed."
+  }
+]

@@ -1,0 +1,136 @@
+[
+  {
+    "platform": "apple",
+    "hosts": [
+      "developer.apple.com",
+      "support.apple.com"
+    ],
+    "termsURLs": [
+      "https://www.apple.com/legal/internet-services/terms/site.html",
+      "https://developer.apple.com/terms/"
+    ],
+    "reviewedBy": "project-maintainer",
+    "reviewedAt": "2026-09-27",
+    "decision": "summariesAllowed",
+    "licenseRequirement": null,
+    "attributionRequirement": "Name Apple as the publisher and link to the original page.",
+    "notes": "OriginLens records facts stated by Apple documentation in its own words and links to the page. No Apple text, image or branding is copied into the app, and nothing implies that Apple endorses OriginLens.",
+    "enabled": true
+  },
+  {
+    "platform": "apple-developer-forums",
+    "hosts": [
+      "developer.apple.com",
+      "forums.developer.apple.com"
+    ],
+    "termsURLs": [
+      "https://developer.apple.com/forums/terms-of-use/",
+      "https://developer.apple.com/terms/"
+    ],
+    "reviewedBy": "project-maintainer",
+    "reviewedAt": "2026-09-27",
+    "decision": "summariesAllowed",
+    "licenseRequirement": null,
+    "attributionRequirement": "Describe the thread in our own words, link to it, and say that it is a community discussion.",
+    "notes": "Threads are written by developers, not by Apple, so they count as community evidence. OriginLens stores a link and its own description of what the discussion reports; no post text is copied.",
+    "enabled": true
+  },
+  {
+    "platform": "vendor",
+    "hosts": [
+      "docs.docker.com",
+      "www.jetbrains.com",
+      "code.visualstudio.com"
+    ],
+    "termsURLs": [
+      "https://www.jetbrains.com/legal/docs/terms/",
+      "https://www.docker.com/legal/docker-terms-service/"
+    ],
+    "reviewedBy": "project-maintainer",
+    "reviewedAt": "2026-09-27",
+    "decision": "summariesAllowed",
+    "licenseRequirement": null,
+    "attributionRequirement": "Name the vendor and link to the documentation page.",
+    "notes": "Facts about where a vendor's own application stores its data are summarized in our own words and linked.",
+    "enabled": true
+  },
+  {
+    "platform": "opensource",
+    "hosts": [
+      "docs.brew.sh",
+      "docs.npmjs.com",
+      "pip.pypa.io",
+      "docs.gradle.org",
+      "guides.cocoapods.org",
+      "www.electronjs.org"
+    ],
+    "termsURLs": [
+      "https://opensource.org/licenses"
+    ],
+    "reviewedBy": "project-maintainer",
+    "reviewedAt": "2026-09-27",
+    "decision": "summariesAllowed",
+    "licenseRequirement": null,
+    "attributionRequirement": "Name the project and link to its documentation.",
+    "notes": "Project documentation is summarized in our own words. Where a project publishes its documentation under a licence, the licence is recorded with the source.",
+    "enabled": true
+  },
+  {
+    "platform": "github",
+    "hosts": [
+      "github.com",
+      "gist.github.com",
+      "chromium.googlesource.com"
+    ],
+    "termsURLs": [
+      "https://docs.github.com/site-policy/github-terms-of-service"
+    ],
+    "reviewedBy": "project-maintainer",
+    "reviewedAt": "2026-09-27",
+    "decision": "summariesAllowed",
+    "licenseRequirement": null,
+    "attributionRequirement": "Name the project and link to the file or issue.",
+    "notes": "Repository documentation and issue threads are summarized, never copied. Where a repository carries a licence, it is recorded with the source.",
+    "enabled": true
+  },
+  {
+    "platform": "stackexchange",
+    "hosts": [
+      "stackoverflow.com",
+      "superuser.com",
+      "apple.stackexchange.com",
+      "askubuntu.com",
+      "serverfault.com"
+    ],
+    "termsURLs": [
+      "https://stackoverflow.com/help/licensing",
+      "https://stackoverflow.com/legal/terms-of-service/public"
+    ],
+    "reviewedBy": "Not verified; terms review is required before adding any Stack Exchange source",
+    "reviewedAt": "2026-09-16",
+    "decision": "summariesAllowed",
+    "licenseRequirement": "Record the Creative Commons licence (CC BY-SA 4.0 for contributions after 2018-05-02; earlier contributions use the licence in force at the time).",
+    "attributionRequirement": "Link to the original question, name Stack Overflow as the publisher, record the licence, and make clear that the content is a community discussion rather than documentation.",
+    "notes": "This adapter is disabled pending a review of the platform terms. The pack contains no sources from this platform.",
+    "enabled": false
+  },
+  {
+    "platform": "reddit",
+    "hosts": [
+      "reddit.com",
+      "www.reddit.com",
+      "old.reddit.com"
+    ],
+    "termsURLs": [
+      "https://redditinc.com/policies/developer-terms",
+      "https://redditinc.com/policies/data-api-terms"
+    ],
+    "reviewedBy": "Not verified; terms review is required before adding any Reddit source",
+    "reviewedAt": "2026-09-16",
+    "decision": "linkOnly",
+    "licenseRequirement": null,
+    "attributionRequirement": "Record a link and name Reddit as the publisher. Never copy post or comment text, and never imply that Reddit endorses OriginLens.",
+    "notes": "This adapter is disabled pending a review of the platform terms. The pack contains no sources from this platform.",
+    "enabled": false
+  }
+]

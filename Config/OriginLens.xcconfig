@@ -1,0 +1,40 @@
+// OriginLens shared build configuration.
+//
+// The identity and links of the published app live here, tracked: none of it is secret, and a fresh clone must
+// build what is released. scripts/release/release.defaults.env carries the same values for the release scripts.
+// Config/OriginLens.local.xcconfig (git-ignored, optional) is only for what belongs to one Mac, such as a personal
+// Team ID, or for trying a fork under another identity, for example:
+//
+//   ORIGINLENS_BUNDLE_IDENTIFIER = com.yourcompany.OriginLens
+//   ORIGINLENS_TEAM_ID = ABCDE12345
+//
+// Note: "//" starts a comment in xcconfig files, so URLs are written as https:/$()/host.
+// Never put certificates, passwords or API keys in xcconfig files.
+
+MARKETING_VERSION = 0.4.7
+CURRENT_PROJECT_VERSION = 11
+MACOSX_DEPLOYMENT_TARGET = 14.0
+
+ORIGINLENS_BUNDLE_IDENTIFIER = com.csrworks.OriginLens
+ORIGINLENS_TEAM_ID =
+
+// Public keys that may sign knowledge packs, as "identifier:base64" entries separated by commas.
+// Empty by default: an unconfigured build installs no packs and uses the knowledge bundled in the app.
+// Create a key pair with: knowledge-pipeline keygen --output ~/.originlens-keys --key-id knowledge
+ORIGINLENS_KNOWLEDGE_KEYS =
+
+// The public site, built from landing-page/ by Cloudflare Pages. A host ending in ".invalid" (reserved by RFC 2606)
+// marks a build as unconfigured, and the About window says so out loud.
+// Contact opens the site's contact page, which shows the email address, so the address can change without a new
+// build. Support opens the Ko-fi page directly. An empty link hides every button, menu item and card that would lead
+// to it.
+ORIGINLENS_SUPPORT_URL = https:/$()/ko-fi.com/csrworksapp
+ORIGINLENS_WEBSITE_URL = https:/$()/originlens.pages.dev
+ORIGINLENS_PRIVACY_URL = https:/$()/originlens.pages.dev/privacy.html
+ORIGINLENS_RELEASE_NOTES_URL = https:/$()/originlens.pages.dev/releases.html
+// /download always redirects to the newest published disk image, so an old copy of the app never links to a file
+// that a later release removed.
+ORIGINLENS_DOWNLOAD_URL = https:/$()/originlens.pages.dev/download
+ORIGINLENS_CONTACT_URL = https:/$()/originlens.pages.dev/contact
+
+#include? "OriginLens.local.xcconfig"

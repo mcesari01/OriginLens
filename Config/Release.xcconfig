@@ -1,0 +1,11 @@
+#include "OriginLens.xcconfig"
+
+// Direct distribution: Developer ID signing with the Hardened Runtime (required for notarization).
+// Set ORIGINLENS_TEAM_ID in Config/OriginLens.local.xcconfig or pass DEVELOPMENT_TEAM on the command line.
+CODE_SIGN_IDENTITY = Developer ID Application
+CODE_SIGN_STYLE = Manual
+DEVELOPMENT_TEAM = $(ORIGINLENS_TEAM_ID)
+ENABLE_HARDENED_RUNTIME = YES
+CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO
+OTHER_CODE_SIGN_FLAGS = --timestamp
+DEBUG_INFORMATION_FORMAT = dwarf-with-dsym

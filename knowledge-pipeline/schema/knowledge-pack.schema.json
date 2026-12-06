@@ -1,0 +1,128 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/originlens/knowledge-pack.schema.json",
+  "title": "OriginLens knowledge pack",
+  "description": "A versioned set of curated statements about filesystem locations, with the sources they rest on. Packs contain structured facts, short original summaries and links — never copies of the pages they were written from.",
+  "type": "object",
+  "required": ["formatVersion", "identifier", "version", "title", "createdAt", "entries"],
+  "additionalProperties": false,
+  "properties": {
+    "formatVersion": { "type": "integer", "const": 1 },
+    "identifier": { "type": "string", "minLength": 1, "description": "Reverse-DNS identifier of the pack." },
+    "version": { "type": "integer", "minimum": 0, "description": "Monotonic. A pack may only be replaced by a higher version." },
+    "title": { "type": "string", "minLength": 1 },
+    "summary": { "type": ["string", "null"] },
+    "createdAt": { "$ref": "#/$defs/date" },
+    "publisher": { "type": ["string", "null"] },
+    "policyURL": { "type": ["string", "null"], "format": "uri" },
+    "minimumApplicationVersion": { "type": ["string", "null"], "description": "Marketing version of OriginLens required, e.g. \"0.2.0\"." },
+    "entries": { "type": "array", "items": { "$ref": "#/$defs/entry" } }
+  },
+  "$defs": {
+    "date": {
+      "type": "string",
+      "description": "Either a day (2026-09-16) or a full ISO 8601 timestamp.",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}(T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?(Z|[+-]\\d{2}:?\\d{2})?)?$"
+    },
+    "safetyLevel": {
+      "type": "string",
+      "enum": ["safe", "lowRisk", "reviewRequired", "unknown", "highRisk", "protected"],
+      "description": "Written by name. A knowledge entry may never declare a level more permissive than its evidence tier and its content kind allow."
+    },
+    "evidenceTier": {
+      "type": "string",
+      "enum": [
+        "officialDocumentation",
+        "vendorDocumentation",
+        "openSourceDocumentation",
+        "communityConsensus",
+        "singleCommunityReport",
+        "modelInference"
+      ],
+      "description": "A source carries one of the first three, or singleCommunityReport. communityConsensus and modelInference are computed by the app and are rejected on a single source."
+    },
+    "source": {
+      "type": "object",
+      "required": ["id", "title", "url", "publisher", "tier", "retrievedAt"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "format": "uuid" },
+        "title": { "type": "string", "minLength": 1, "description": "Written by the curator; never a copied headline." },
+        "url": { "type": "string", "format": "uri", "pattern": "^https://" },
+        "publisher": { "type": "string", "minLength": 1 },
+        "tier": { "$ref": "#/$defs/evidenceTier" },
+        "publishedAt": { "anyOf": [{ "$ref": "#/$defs/date" }, { "type": "null" }] },
+        "retrievedAt": { "$ref": "#/$defs/date", "description": "When a curator last opened the page and confirmed what it says." },
+        "attributionText": { "type": ["string", "null"], "description": "Required for community and Creative Commons sources." },
+        "licenseText": { "type": ["string", "null"], "description": "Required for Stack Exchange sources (CC BY-SA)." },
+        "usage": {
+          "type": "string",
+          "enum": ["summarized", "linkOnly"],
+          "default": "summarized",
+          "description": "linkOnly means the platform's terms do not allow reusing the content: only a manually reviewed link is kept."
+        }
+      }
+    },
+    "requirement": {
+      "type": "object",
+      "required": ["kind"],
+      "additionalProperties": false,
+      "description": "A condition OriginLens checks against the item itself before it applies the entry.",
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "ownerApplicationNotRunning",
+            "unmodifiedForDays",
+            "noDatabaseFiles",
+            "noSourceControl",
+            "noCredentialFiles",
+            "isDirectory"
+          ]
+        },
+        "days": { "type": ["integer", "null"], "minimum": 1, "description": "Only for unmodifiedForDays." }
+      }
+    },
+    "entry": {
+      "type": "object",
+      "required": [
+        "id", "pattern", "category", "purposeSummary", "confidence",
+        "maximumRecommendedSafetyLevel", "sources", "lastVerifiedAt", "title", "contentKind"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "format": "uuid" },
+        "pattern": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Component-wise glob: ~ anchors the home folder, * matches one component, ** any depth."
+        },
+        "applicationIdentifier": { "type": ["string", "null"], "description": "Bundle identifier of the owning app, when there is exactly one." },
+        "category": { "type": "string", "description": "A FileCategory raw value, e.g. caches, userData, developerArtifacts." },
+        "purposeSummary": { "type": "string", "minLength": 1, "maxLength": 400, "description": "Short original summary. Never a quotation." },
+        "safetyConditions": { "type": "array", "items": { "type": "string", "maxLength": 240 } },
+        "contraindications": { "type": "array", "items": { "type": "string", "maxLength": 240 } },
+        "confidence": { "type": "number", "minimum": 0.05, "maximum": 1 },
+        "maximumRecommendedSafetyLevel": { "$ref": "#/$defs/safetyLevel" },
+        "sources": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/source" } },
+        "lastVerifiedAt": { "$ref": "#/$defs/date" },
+        "macOSVersions": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Versions the entry was verified for: \"14\", \"14.2\", \"14+\", \"13-15\". Empty means any."
+        },
+        "applicationVersions": { "type": "array", "items": { "type": "string" } },
+        "status": { "type": "string", "enum": ["draft", "verified", "disputed", "deprecated"], "default": "verified" },
+        "title": { "type": "string", "minLength": 1 },
+        "contentKind": {
+          "type": "string",
+          "enum": ["cache", "temporaryData", "generatedOutput", "logs", "applicationSupport", "settings", "userData", "mixed"]
+        },
+        "appliesToDescendants": { "type": "boolean", "default": false },
+        "creator": { "type": ["string", "null"], "description": "Display name of the app or tool that creates the data." },
+        "regenerability": { "type": "string", "enum": ["automatic", "onDemand", "manual", "none"], "default": "onDemand" },
+        "requirements": { "type": "array", "items": { "$ref": "#/$defs/requirement" } }
+      }
+    }
+  }
+}

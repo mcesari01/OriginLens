@@ -1,0 +1,45 @@
+# Build output
+build/
+DerivedData/
+OriginLensKit/.build/
+OriginLensKit/.swiftpm/
+*.xcarchive
+*.dmg
+*.zip
+*.sha256
+
+# Xcode user data
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+
+# Local configuration and secrets — never commit
+Config/OriginLens.local.xcconfig
+scripts/release/release.env
+*.p12
+*.cer
+*.certSigningRequest
+*.mobileprovision
+*.provisionprofile
+AuthKey_*.p8
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# Knowledge-pipeline output and signing keys (never commit a private key)
+knowledge-pipeline/.build/
+knowledge-pipeline/build/
+*.ed25519.key
+*.olknowledge
+
+# Local editor/tooling configuration
+.claude/
+
+# Built site (assembled by landing-page/build.sh)
+landing-page/dist/
+
+# Personal working notes
+/TODO*
+/notes-private/

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleDisplayName</key>
+	<string>OriginLens</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.utilities</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>$(MACOSX_DEPLOYMENT_TARGET)</string>
+	<key>NSHumanReadableCopyright</key>
+	<string>OriginLens. Free to use, no locked features.</string>
+	<key>NSDesktopFolderUsageDescription</key>
+	<string>OriginLens reads the names, sizes and dates of items on your Desktop to show what uses space. File contents are read only if you run the optional duplicate analysis, and only on this Mac. Nothing leaves your Mac.</string>
+	<key>NSDocumentsFolderUsageDescription</key>
+	<string>OriginLens reads the names, sizes and dates of items in Documents to show what uses space. File contents are read only if you run the optional duplicate analysis, and only on this Mac. Nothing leaves your Mac.</string>
+	<key>NSDownloadsFolderUsageDescription</key>
+	<string>OriginLens reads the names, sizes and dates of items in Downloads to find old installers and archives. File contents are read only if you run the optional duplicate analysis, and only on this Mac. Nothing leaves your Mac.</string>
+	<key>NSRemovableVolumesUsageDescription</key>
+	<string>OriginLens reads the names, sizes and dates of items on removable volumes you choose to scan. File contents are read only if you run the optional duplicate analysis, and only on this Mac. Nothing leaves your Mac.</string>
+	<key>NSNetworkVolumesUsageDescription</key>
+	<string>OriginLens reads the names, sizes and dates of items on network volumes you choose to scan. File contents are read only if you run the optional duplicate analysis, and only on this Mac. Nothing leaves your Mac.</string>
+	<key>OriginLensKnowledgeKeys</key>
+	<string>$(ORIGINLENS_KNOWLEDGE_KEYS)</string>
+	<key>OriginLensSupportURL</key>
+	<string>$(ORIGINLENS_SUPPORT_URL)</string>
+	<key>OriginLensWebsiteURL</key>
+	<string>$(ORIGINLENS_WEBSITE_URL)</string>
+	<key>OriginLensPrivacyURL</key>
+	<string>$(ORIGINLENS_PRIVACY_URL)</string>
+	<key>OriginLensReleaseNotesURL</key>
+	<string>$(ORIGINLENS_RELEASE_NOTES_URL)</string>
+	<key>OriginLensDownloadURL</key>
+	<string>$(ORIGINLENS_DOWNLOAD_URL)</string>
+	<key>OriginLensContactURL</key>
+	<string>$(ORIGINLENS_CONTACT_URL)</string>
+</dict>
+</plist>

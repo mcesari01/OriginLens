@@ -1,0 +1,282 @@
+[
+  {
+    "checklist" : {
+      "noLongExcerpts" : true,
+      "platformTermsChecked" : true,
+      "safetyLevelJustified" : true,
+      "sourcesOpenedAndRead" : true,
+      "summariesAreOriginal" : true
+    },
+    "contentHash" : "242d733369ac62204af9ae58b32beeb59f98439d0a14bccede41120f72abf072",
+    "decision" : "approved",
+    "entryKey" : "application-support-folder",
+    "reviewedAt" : "2026-09-27",
+    "reviewer" : "project-maintainer"
+  },
+  {
+    "checklist" : {
+      "noLongExcerpts" : true,
+      "platformTermsChecked" : true,
+      "safetyLevelJustified" : true,
+      "sourcesOpenedAndRead" : true,
+      "summariesAreOriginal" : true
+    },
+    "contentHash" : "980902ccf18f7ff8522f60a2c960332328f92f336fa281f0c6bd124010272de6",
+    "decision" : "approved",
+    "entryKey" : "chrome-cache",
+    "reviewedAt" : "2026-09-27",
+    "reviewer" : "project-maintainer"
+  },
+  {
+    "checklist" : {
+      "noLongExcerpts" : true,
+      "platformTermsChecked" : true,
+      "safetyLevelJustified" : true,
+      "sourcesOpenedAndRead" : true,
+      "summariesAreOriginal" : true
+    },
+    "contentHash" : "36665b3f61a97b38594ee97199b32c715dff17ed798a491a246c618599d649e8",
+    "decision" : "approved",
+    "entryKey" : "chrome-profile",
+    "reviewedAt" : "2026-09-27",
+    "reviewer" : "project-maintainer"
+  },
+  {
+    "checklist" : {
+      "noLongExcerpts" : true,
+      "platformTermsChecked" : true,
+      "safetyLevelJustified" : true,
+      "sourcesOpenedAndRead" : true,
+      "summariesAreOriginal" : true
+    },
+    "contentHash" : "e0bf4d08dd8a8649b2aa866ef3986d04abec55f5477d017bb62ccd402c07a25c",
+    "decision" : "approved",
+    "entryKey" : "cocoapods-cache",
+    "reviewedAt" : "2026-09-27",
+    "reviewer" : "project-maintainer"
+  },
+  {
+    "checklist" : {
+      "noLongExcerpts" : true,
+      "platformTermsChecked" : true,
+      "safetyLevelJustified" : true,
+      "sourcesOpenedAndRead" : true,
+      "summariesAreOriginal" : true
+    },
+    "contentHash" : "1f92892056af9983541e3664a207962ff9a0106613da110fc595b683dfe446f2",
+    "decision" : "approved",
+    "entryKey" : "docker-disk-image",
+    "reviewedAt" : "2026-09-27",
+    "reviewer" : "project-maintainer"
+  },
+  {
+    "checklist" : {
+      "noLongExcerpts" : true,
+      "platformTermsChecked" : true,
+      "safetyLevelJustified" : true,
+      "sourcesOpenedAndRead" : true,
+      "summariesAreOriginal" : true
+    },
+    "contentHash" : "8058f17f48de5f6114c2081b3a9efeaa7ee8fbed98a90d414e393740118ff211",
+    "decision" : "approved",
+    "entryKey" : "electron-app-cache",
+    "reviewedAt" : "2026-09-27",
+    "reviewer" : "project-maintainer"
+  },
+  {
+    "checklist" : {
+      "noLongExcerpts" : true,
+      "platformTermsChecked" : true,
+      "safetyLevelJustified" : true,
+      "sourcesOpenedAndRead" : true,
+      "summariesAreOriginal" : true
+    },
+    "contentHash" : "e7ff8aa490adc75caaf27f3055247af172f0b5b4271cd852b5d2ec8d570e0ced",
+    "decision" : "approved",
+    "entryKey" : "electron-app-code-cache",
+    "reviewedAt" : "2026-09-27",
+    "reviewer" : "project-maintainer"
+  },
+  {
+    "checklist" : {
+      "noLongExcerpts" : true,
+      "platformTermsChecked" : true,
+      "safetyLevelJustified" : true,
+      "sourcesOpenedAndRead" : true,
+      "summariesAreOriginal" : true
+    },
+    "contentHash" : "1da0a1ea44657b80e59279809a88e407a667d802402fbf9c2e68ebbe388f238a",
+    "decision" : "approved",
+    "entryKey" : "gradle-caches",
+    "reviewedAt" : "2026-09-27",
+    "reviewer" : "project-maintainer"
+  },
+  {
+    "checklist" : {
+      "noLongExcerpts" : true,
+      "platformTermsChecked" : true,
+      "safetyLevelJustified" : true,
+      "sourcesOpenedAndRead" : true,
+      "summariesAreOriginal" : true
+    },
+    "contentHash" : "38b330f6a30926941e7defa5ee9b9f528c4f859dc74adaf0f23f6f7453c44c40",
+    "decision" : "approved",
+    "entryKey" : "homebrew-cache",
+    "reviewedAt" : "2026-09-27",
+    "reviewer" : "project-maintainer"
+  },
+  {
+    "checklist" : {
+      "noLongExcerpts" : true,
+      "platformTermsChecked" : true,
+      "safetyLevelJustified" : true,
+      "sourcesOpenedAndRead" : true,
+      "summariesAreOriginal" : true
+    },
+    "contentHash" : "22ecb014f4347c5da736fff8a5344125e5460a2c2f3713ef1605b8037257ce63",
+    "decision" : "approved",
+    "entryKey" : "ios-device-backups",
+    "reviewedAt" : "2026-09-27",
+    "reviewer" : "project-maintainer"
+  },
+  {
+    "checklist" : {
+      "noLongExcerpts" : true,
+      "platformTermsChecked" : true,
+      "safetyLevelJustified" : true,
+      "sourcesOpenedAndRead" : true,
+      "summariesAreOriginal" : true
+    },
+    "contentHash" : "dd9c498b39318a539600b5aaf1c03fe5a05e4be34338e68f9bce81a9c2a0496c",
+    "decision" : "approved",
+    "entryKey" : "jetbrains-caches",
+    "reviewedAt" : "2026-09-27",
+    "reviewer" : "project-maintainer"
+  },
+  {
+    "checklist" : {
+      "noLongExcerpts" : true,
+      "platformTermsChecked" : true,
+      "safetyLevelJustified" : true,
+      "sourcesOpenedAndRead" : true,
+      "summariesAreOriginal" : true
+    },
+    "contentHash" : "f5d987a2670fe3b6123f30a1f3bad046d1fae62c4a999d1e6b0e696f00bc0246",
+    "decision" : "approved",
+    "entryKey" : "jetbrains-settings",
+    "reviewedAt" : "2026-09-27",
+    "reviewer" : "project-maintainer"
+  },
+  {
+    "checklist" : {
+      "noLongExcerpts" : true,
+      "platformTermsChecked" : true,
+      "safetyLevelJustified" : true,
+      "sourcesOpenedAndRead" : true,
+      "summariesAreOriginal" : true
+    },
+    "contentHash" : "0c5b025eda9ef4af3c3217524aaba46b35e17492c9f068b39e75d82ce0162386",
+    "decision" : "approved",
+    "entryKey" : "npm-cache",
+    "reviewedAt" : "2026-09-27",
+    "reviewer" : "project-maintainer"
+  },
+  {
+    "checklist" : {
+      "noLongExcerpts" : true,
+      "platformTermsChecked" : true,
+      "safetyLevelJustified" : true,
+      "sourcesOpenedAndRead" : true,
+      "summariesAreOriginal" : true
+    },
+    "contentHash" : "63326415fd53e248c79389dd567a9a5000c71c6193af717cdcb3166d79f61201",
+    "decision" : "approved",
+    "entryKey" : "photos-library",
+    "reviewedAt" : "2026-09-27",
+    "reviewer" : "project-maintainer"
+  },
+  {
+    "checklist" : {
+      "noLongExcerpts" : true,
+      "platformTermsChecked" : true,
+      "safetyLevelJustified" : true,
+      "sourcesOpenedAndRead" : true,
+      "summariesAreOriginal" : true
+    },
+    "contentHash" : "ca7574d508736b891e215e9ad3c7cf0e08ff47f6900fb90fb8601bc0153fb615",
+    "decision" : "approved",
+    "entryKey" : "pip-cache",
+    "reviewedAt" : "2026-09-27",
+    "reviewer" : "project-maintainer"
+  },
+  {
+    "checklist" : {
+      "noLongExcerpts" : true,
+      "platformTermsChecked" : true,
+      "safetyLevelJustified" : true,
+      "sourcesOpenedAndRead" : true,
+      "summariesAreOriginal" : true
+    },
+    "contentHash" : "78697a751c5d374c70074900327ea1d95172cab35c86419bacdfce03afe9c45d",
+    "decision" : "approved",
+    "entryKey" : "preferences-folder",
+    "reviewedAt" : "2026-09-27",
+    "reviewer" : "project-maintainer"
+  },
+  {
+    "checklist" : {
+      "noLongExcerpts" : true,
+      "platformTermsChecked" : true,
+      "safetyLevelJustified" : true,
+      "sourcesOpenedAndRead" : true,
+      "summariesAreOriginal" : true
+    },
+    "contentHash" : "d372e59700eddd76bf1e22d1a6353b7e37dbb3873d17d7ce9302f29faf0254be",
+    "decision" : "approved",
+    "entryKey" : "user-caches-folder",
+    "reviewedAt" : "2026-09-27",
+    "reviewer" : "project-maintainer"
+  },
+  {
+    "checklist" : {
+      "noLongExcerpts" : true,
+      "platformTermsChecked" : true,
+      "safetyLevelJustified" : true,
+      "sourcesOpenedAndRead" : true,
+      "summariesAreOriginal" : true
+    },
+    "contentHash" : "e5baddbd2dc87bf18046dc9e498207f0935344eb092779d3d3f3c6f4469f49fe",
+    "decision" : "approved",
+    "entryKey" : "vscode-folder",
+    "reviewedAt" : "2026-09-27",
+    "reviewer" : "project-maintainer"
+  },
+  {
+    "checklist" : {
+      "noLongExcerpts" : true,
+      "platformTermsChecked" : true,
+      "safetyLevelJustified" : true,
+      "sourcesOpenedAndRead" : true,
+      "summariesAreOriginal" : true
+    },
+    "contentHash" : "e792d586a71904565673bc2a7c5fbdd28ce3e1d3df6760ba9f3ebc5b7ff1264d",
+    "decision" : "approved",
+    "entryKey" : "vscode-user-data",
+    "reviewedAt" : "2026-09-27",
+    "reviewer" : "project-maintainer"
+  },
+  {
+    "checklist" : {
+      "noLongExcerpts" : true,
+      "platformTermsChecked" : true,
+      "safetyLevelJustified" : true,
+      "sourcesOpenedAndRead" : true,
+      "summariesAreOriginal" : true
+    },
+    "contentHash" : "4cb9dc50e010738f2d4964cef62978958d888ac8b9072f688035648acd3c838c",
+    "decision" : "approved",
+    "entryKey" : "xcode-derived-data",
+    "reviewedAt" : "2026-09-27",
+    "reviewer" : "project-maintainer"
+  }
+]

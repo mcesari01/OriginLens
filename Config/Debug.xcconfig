@@ -1,0 +1,7 @@
+#include "OriginLens.xcconfig"
+
+// Local development builds are signed ad hoc so a fresh checkout builds without an Apple Developer account.
+CODE_SIGN_IDENTITY = -
+CODE_SIGN_STYLE = Manual
+DEVELOPMENT_TEAM =
+ENABLE_HARDENED_RUNTIME = YES

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — OriginLens</title>
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="index.html"><img src="assets/icon.png" alt="" width="32" height="32"> OriginLens</a>
+    </nav>
+  </header>
+  <main class="legal" id="main">
+    <h1>Privacy Policy</h1>
+    <p class="muted">Last updated: 28 September 2026. This policy covers the OriginLens app for macOS and this website, originlens.pages.dev.</p>
+
+    <h2>Summary</h2>
+    <ul>
+      <li>OriginLens works on your Mac. It has no account, no telemetry, no analytics and no advertising, and it does not collect, transmit or sell personal information.</li>
+      <li>Scanning reads metadata only: names, sizes, dates and types. File contents are read only if you run the optional duplicate analysis, and only on your Mac.</li>
+      <li>Everything OriginLens records stays on your Mac, and you can delete it from the app.</li>
+      <li>The app cannot connect to the internet. Links you choose open in your web browser.</li>
+      <li>This website sets no cookies and runs no analytics or third-party scripts. Its host, Cloudflare, processes the technical data needed to deliver it.</li>
+    </ul>
+
+    <h2>Who publishes OriginLens</h2>
+    <p>OriginLens is developed and published by csrworksapp. For anything about privacy, write to <a href="mailto:csrworksapp@gmail.com">csrworksapp@gmail.com</a>.</p>
+
+    <h2>What the app reads</h2>
+    <h3>When it scans</h3>
+    <p>OriginLens scans only the folders or volumes you choose. For each item it reads metadata: name, location, size and space on disk, dates, type, ownership, file flags, link count and the names of extended attributes. When you inspect an item it can also read a few small records about it: download information that macOS attached to the file (such as the address it came from), and for applications their <code>Info.plist</code> (identifier, name, version) and code-signing information. File contents are not read during scans.</p>
+    <h3>When you run the optional duplicate analysis</h3>
+    <p>Duplicate analysis starts only when you ask for it. It reads the contents of files that have the same size, on your Mac, to compute fingerprints (SHA-256) and find identical copies. Files stored only in iCloud are skipped, so nothing is downloaded to compare them.</p>
+    <h3>Folder access and the App Sandbox</h3>
+    <p>OriginLens runs in the macOS App Sandbox. It can read a folder only after you choose it in the macOS folder panel; the permission is remembered on your Mac and can be revoked in Settings › Scanning. Other apps' data folders are skipped unless you turn them on in the same place.</p>
+    <h3>Full Disk Access</h3>
+    <p>Full Disk Access is optional. It is a macOS permission that you grant or remove in System Settings › Privacy &amp; Security › Full Disk Access; OriginLens cannot grant it to itself. With it, OriginLens can also read the names and sizes of items in locations macOS protects, such as Mail, Messages and Safari data. To tell whether it is on, OriginLens tries to list one protected folder, without reading any file in it. After an update, macOS may treat the new version as a different app, so the permission may have to be removed and added again.</p>
+
+    <h2>What the app stores, and where</h2>
+    <p>Everything stays on your Mac, inside the app's private macOS container:</p>
+    <ul>
+      <li>scan results: the locations, sizes, dates and classifications of scanned items;</li>
+      <li>the cleanup journal: which items were moved to the Trash, from where and to where, so they can be put back;</li>
+      <li>cached fingerprints from duplicate analysis;</li>
+      <li>your settings, the folders you allowed it to read and the exclusions you set;</li>
+      <li>feedback you give on an explanation, stored under a generic pattern without the item's path. Sharing it is off; you can export a redacted copy yourself.</li>
+    </ul>
+    <p>The knowledge base that explains items is a file inside the app. OriginLens never downloads it or anything else.</p>
+
+    <h3>Moving from 0.4.6 to 0.4.7</h3>
+    <p>Version 0.4.7 uses a new app identity. macOS treats it as a separate app, so settings, scan history, cleanup history, folder permissions and Full Disk Access do not transfer. Before updating, restore any cleanups you still need to undo in 0.4.6 or keep that version available. Items already in the Trash remain there and can still be restored with Finder.</p>
+
+    <h2>Logs</h2>
+    <p>OriginLens writes technical messages to the macOS unified log on your Mac. Paths are shortened by default (for example <code>~/Library/Caches/…(+3)</code>); full paths are included only if you turn that on in Settings › Privacy. OriginLens sends no logs anywhere. If you allow macOS to share analytics with Apple, macOS may include reports about apps, OriginLens among them; that is covered by Apple's settings and policy.</p>
+
+    <h2>What the app sends</h2>
+    <p>Nothing. The app has no permission to use the network, so the sandbox does not let it connect to anything. When you choose a link — release notes, this policy, the website, the contact page, a knowledge source, or “Support development” — it opens in your default web browser, which then handles that page like any other.</p>
+    <h3>Search community sources</h3>
+    <p>In the inspector you can ask OriginLens to search the web for discussions about a kind of item. Before anything happens, it shows the text it would search for: a generic description built without your user name, folder names or file names, which you can change. Only if you confirm does your browser open a search on DuckDuckGo (<code>duckduckgo.com</code>), optionally limited to Stack Overflow, Apple's developer sites or Reddit. DuckDuckGo receives that text and what your browser normally sends, such as your IP address, under its own privacy policy. OriginLens does not see the results.</p>
+    <h3>Support development</h3>
+    <p>Support is optional and unlocks nothing. The “Support development” links open OriginLens's page on Ko-fi in your browser. Neither the app nor this website sends anything to Ko-fi, and this website loads nothing from it. Anything you enter on Ko-fi is covered by Ko-fi's own privacy policy; when you support OriginLens there, Ko-fi may share details such as your name, your message and the amount with its publisher, as that policy describes.</p>
+
+    <h2>What OriginLens removes</h2>
+    <p>Nothing without your review. After you confirm a cleanup, items are moved to the Trash, never deleted permanently, and the journal lets you put them back from OriginLens. Space is freed when you empty the Trash yourself.</p>
+
+    <h2>Deleting what OriginLens stored</h2>
+    <ul>
+      <li><strong>Settings › Privacy › Delete Scan History and Cached Data</strong> removes scan results, cached fingerprints and the history of past cleanups. It deletes none of your files. After it, OriginLens can no longer put back items from earlier cleanups: they stay in the Trash, and you can still drag them out yourself.</li>
+      <li><strong>Settings › Knowledge</strong> deletes the feedback you gave.</li>
+      <li><strong>Settings › Scanning</strong> revokes access to folders you chose.</li>
+      <li>To remove everything, quit OriginLens and move it to the Trash. Its private macOS container can be removed separately from your user Library. Full Disk Access, if you granted it, is removed in System Settings.</li>
+    </ul>
+
+    <h2>This website</h2>
+    <p>This website is hosted on Cloudflare Pages by Cloudflare, Inc. To deliver it and protect it from abuse, Cloudflare processes technical data such as your IP address, the pages and files requested and your browser's user agent, and may keep it in logs, as described in <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare's privacy policy</a>. Cloudflare also asks browsers to report connections to this site that fail (Network Error Logging, sent to <code>a.nel.cloudflare.com</code>). The site itself sets no cookies, uses no analytics and loads no third-party scripts, fonts or embedded content. The downloads and their SHA-256 checksums are served from this same site.</p>
+
+    <h2>Email</h2>
+    <p>If you write to <a href="mailto:csrworksapp@gmail.com">csrworksapp@gmail.com</a>, your message and address are received through Gmail, a Google service, and are used only to answer you. OriginLens never sends email by itself, and a message holds only what you choose to put in it.</p>
+
+    <h2>Your requests</h2>
+    <p>OriginLens holds no information about you on any server. The only personal information its publisher can hold is what you send by email and what Ko-fi shares when you support OriginLens there. To ask what that is, to correct it or to have it deleted, write to <a href="mailto:csrworksapp@gmail.com">csrworksapp@gmail.com</a>.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>This page changes when OriginLens changes what it does with data; the date at the top shows the latest change, and the release notes mention it.</p>
+
+    <p class="muted"><a href="index.html">Back to OriginLens</a> · <a href="contact.html">Help &amp; contact</a> · <a href="releases.html">Release notes</a></p>
+  </main>
+</body>
+</html>

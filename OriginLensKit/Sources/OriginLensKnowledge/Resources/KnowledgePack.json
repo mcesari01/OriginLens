@@ -1,0 +1,909 @@
+{
+  "createdAt" : "2026-09-18T22:56:36Z",
+  "entries" : [
+    {
+      "applicationIdentifier" : "com.apple.Photos",
+      "applicationVersions" : [
+
+      ],
+      "appliesToDescendants" : true,
+      "category" : "userData",
+      "confidence" : 0.95,
+      "contentKind" : "userData",
+      "contraindications" : [
+        "Folders inside the library, such as thumbnails and derivatives, look like caches but belong to the library.",
+        "Remove photos in the Photos app; changing the package in the Finder can damage the library."
+      ],
+      "creator" : "Photos",
+      "id" : "F734B631-A672-58AD-915C-E04619DA999C",
+      "lastVerifiedAt" : "2026-09-16T00:00:00Z",
+      "macOSVersions" : [
+
+      ],
+      "maximumRecommendedSafetyLevel" : "highRisk",
+      "pattern" : "**/*.photoslibrary",
+      "purposeSummary" : "Apple describes the photo library as where Photos stores and reads your pictures, kept in the Pictures folder unless you move it.",
+      "regenerability" : "none",
+      "requirements" : [
+
+      ],
+      "safetyConditions" : [
+
+      ],
+      "sources" : [
+        {
+          "id" : "755AB91D-5257-5534-ACFB-D3F803A17AA0",
+          "publisher" : "Apple",
+          "retrievedAt" : "2026-09-16T00:00:00Z",
+          "tier" : "officialDocumentation",
+          "title" : "Apple's Photos guide explaining what the photo library is and where it is kept",
+          "url" : "https://support.apple.com/guide/photos/photo-library-overview-pht211de786/mac",
+          "usage" : "summarized"
+        }
+      ],
+      "status" : "verified",
+      "title" : "Photos library"
+    },
+    {
+      "applicationVersions" : [
+
+      ],
+      "appliesToDescendants" : true,
+      "category" : "packageManagerCaches",
+      "confidence" : 0.9,
+      "contentKind" : "cache",
+      "contraindications" : [
+        "The next build downloads its dependencies again."
+      ],
+      "creator" : "Gradle",
+      "id" : "1CBE117B-66C1-5216-9CE2-B88EA4F9D002",
+      "lastVerifiedAt" : "2026-09-16T00:00:00Z",
+      "macOSVersions" : [
+
+      ],
+      "maximumRecommendedSafetyLevel" : "safe",
+      "pattern" : "~/.gradle/caches",
+      "purposeSummary" : "Gradle keeps downloaded dependencies and build caches in its home folder and removes what has not been used for a while on its own; anything missing is fetched or built again.",
+      "regenerability" : "onDemand",
+      "requirements" : [
+
+      ],
+      "safetyConditions" : [
+        "No build is running."
+      ],
+      "sources" : [
+        {
+          "id" : "6EE2C364-45DD-5BA9-8472-9032E322F572",
+          "publisher" : "Gradle",
+          "retrievedAt" : "2026-09-16T00:00:00Z",
+          "tier" : "openSourceDocumentation",
+          "title" : "Gradle's documentation for the directories in its user home folder",
+          "url" : "https://docs.gradle.org/current/userguide/directory_layout.html",
+          "usage" : "summarized"
+        }
+      ],
+      "status" : "verified",
+      "title" : "Gradle cache"
+    },
+    {
+      "applicationVersions" : [
+
+      ],
+      "appliesToDescendants" : true,
+      "category" : "packageManagerCaches",
+      "confidence" : 0.93,
+      "contentKind" : "cache",
+      "contraindications" : [
+        "The next install downloads what it needs again, which needs a network connection."
+      ],
+      "creator" : "npm",
+      "id" : "712D2AB1-368A-5DEA-88CB-341EB5479386",
+      "lastVerifiedAt" : "2026-09-16T00:00:00Z",
+      "macOSVersions" : [
+
+      ],
+      "maximumRecommendedSafetyLevel" : "safe",
+      "pattern" : "~/.npm/_cacache",
+      "purposeSummary" : "npm describes this cache as self-healing and says the only reason to clear it is to get disk space back; packages are downloaded again when they are needed.",
+      "regenerability" : "onDemand",
+      "requirements" : [
+
+      ],
+      "safetyConditions" : [
+        "No install is running."
+      ],
+      "sources" : [
+        {
+          "id" : "4A0A5FD2-3BD4-5715-9CBD-892527154CAD",
+          "publisher" : "npm",
+          "retrievedAt" : "2026-09-16T00:00:00Z",
+          "tier" : "openSourceDocumentation",
+          "title" : "npm's documentation for its package cache",
+          "url" : "https://docs.npmjs.com/cli/v10/commands/npm-cache",
+          "usage" : "summarized"
+        }
+      ],
+      "status" : "verified",
+      "title" : "npm package cache"
+    },
+    {
+      "applicationVersions" : [
+
+      ],
+      "appliesToDescendants" : false,
+      "category" : "applicationSupport",
+      "confidence" : 0.9,
+      "contentKind" : "applicationSupport",
+      "contraindications" : [
+        "It often holds licences, accounts, profiles or documents that exist nowhere else.",
+        "Parts of it may be caches, but the folder as a whole is not disposable."
+      ],
+      "id" : "2081B0D2-3000-5CDA-91DA-A7E8FE4DE856",
+      "lastVerifiedAt" : "2026-09-16T00:00:00Z",
+      "macOSVersions" : [
+
+      ],
+      "maximumRecommendedSafetyLevel" : "reviewRequired",
+      "pattern" : "~/Library/Application Support/*",
+      "purposeSummary" : "Application Support holds the files an app needs to work apart from your documents, usually in a folder named after the app.",
+      "regenerability" : "manual",
+      "requirements" : [
+
+      ],
+      "safetyConditions" : [
+        "The app was uninstalled and you do not plan to reinstall it."
+      ],
+      "sources" : [
+        {
+          "id" : "A4798B65-16CD-5974-8910-D9A5425CB596",
+          "publishedAt" : "2018-04-09T00:00:00Z",
+          "publisher" : "Apple",
+          "retrievedAt" : "2026-09-16T00:00:00Z",
+          "tier" : "officialDocumentation",
+          "title" : "Apple's file system guide, describing what belongs in the Library subdirectories",
+          "url" : "https://developer.apple.com/library/archive/documentation/FileManagement/Conceptual/FileSystemProgrammingGuide/FileSystemOverview/FileSystemOverview.html",
+          "usage" : "summarized"
+        }
+      ],
+      "status" : "verified",
+      "title" : "Application support data"
+    },
+    {
+      "applicationVersions" : [
+
+      ],
+      "appliesToDescendants" : true,
+      "category" : "caches",
+      "confidence" : 0.8,
+      "contentKind" : "cache",
+      "contraindications" : [
+        "Nothing stops an app from putting real data in a folder called Cache.",
+        "Databases, profiles or documents inside mean this description does not fit."
+      ],
+      "id" : "0009FDB6-74B0-5715-8A25-7D2AEAB4AAA2",
+      "lastVerifiedAt" : "2026-09-16T00:00:00Z",
+      "macOSVersions" : [
+
+      ],
+      "maximumRecommendedSafetyLevel" : "lowRisk",
+      "pattern" : "~/Library/Application Support/*/Cache",
+      "purposeSummary" : "Apps built on Electron keep the browser engine's disk cache inside their own Application Support folder, next to cookies and local storage, and rebuild it when it is missing.",
+      "regenerability" : "automatic",
+      "requirements" : [
+        {
+          "kind" : "noDatabaseFiles"
+        },
+        {
+          "kind" : "noSourceControl"
+        },
+        {
+          "kind" : "noCredentialFiles"
+        }
+      ],
+      "safetyConditions" : [
+        "The app is closed.",
+        "The folder holds only cached web content, not documents or settings."
+      ],
+      "sources" : [
+        {
+          "id" : "D4B2293F-300F-578E-B017-0854C667EA66",
+          "publisher" : "Electron",
+          "retrievedAt" : "2026-09-16T00:00:00Z",
+          "tier" : "openSourceDocumentation",
+          "title" : "Electron's documentation for the folders an app uses on macOS",
+          "url" : "https://www.electronjs.org/docs/latest/api/app",
+          "usage" : "summarized"
+        }
+      ],
+      "status" : "verified",
+      "title" : "Cache of an app built on Electron"
+    },
+    {
+      "applicationVersions" : [
+
+      ],
+      "appliesToDescendants" : true,
+      "category" : "caches",
+      "confidence" : 0.8,
+      "contentKind" : "cache",
+      "contraindications" : [
+        "The app rebuilds it on the next launch, which can make that launch slower."
+      ],
+      "id" : "5E95FE1C-2A51-50AC-BA11-7B69039CBA4C",
+      "lastVerifiedAt" : "2026-09-16T00:00:00Z",
+      "macOSVersions" : [
+
+      ],
+      "maximumRecommendedSafetyLevel" : "lowRisk",
+      "pattern" : "~/Library/Application Support/*/Code Cache",
+      "purposeSummary" : "Apps built on Electron keep the browser engine's disk cache inside their own Application Support folder, next to cookies and local storage, and rebuild it when it is missing.",
+      "regenerability" : "automatic",
+      "requirements" : [
+        {
+          "kind" : "noDatabaseFiles"
+        }
+      ],
+      "safetyConditions" : [
+        "The app is closed."
+      ],
+      "sources" : [
+        {
+          "id" : "D4B2293F-300F-578E-B017-0854C667EA66",
+          "publisher" : "Electron",
+          "retrievedAt" : "2026-09-16T00:00:00Z",
+          "tier" : "openSourceDocumentation",
+          "title" : "Electron's documentation for the folders an app uses on macOS",
+          "url" : "https://www.electronjs.org/docs/latest/api/app",
+          "usage" : "summarized"
+        }
+      ],
+      "status" : "verified",
+      "title" : "Compiled-code cache of an app built on Electron"
+    },
+    {
+      "applicationIdentifier" : "com.microsoft.VSCode",
+      "applicationVersions" : [
+
+      ],
+      "appliesToDescendants" : false,
+      "category" : "applicationSupport",
+      "confidence" : 0.85,
+      "contentKind" : "mixed",
+      "contraindications" : [
+        "The cache folders inside are disposable, but the User folder holds your settings.",
+        "Removing the whole folder resets the editor."
+      ],
+      "creator" : "Visual Studio Code",
+      "id" : "BA9800D7-2DD0-52D1-A97C-91278F3E4A85",
+      "lastVerifiedAt" : "2026-09-16T00:00:00Z",
+      "macOSVersions" : [
+
+      ],
+      "maximumRecommendedSafetyLevel" : "reviewRequired",
+      "pattern" : "~/Library/Application Support/Code",
+      "purposeSummary" : "The folder holds both throwaway data and things you would miss: the editor's caches sit next to your settings and the state of your workspaces.",
+      "regenerability" : "manual",
+      "requirements" : [
+
+      ],
+      "safetyConditions" : [
+
+      ],
+      "sources" : [
+        {
+          "id" : "8CAC8074-F8CB-50D3-AFA7-A1D6F0EDF715",
+          "publisher" : "Microsoft",
+          "retrievedAt" : "2026-09-16T00:00:00Z",
+          "tier" : "vendorDocumentation",
+          "title" : "Visual Studio Code's documentation for user settings and their location",
+          "url" : "https://code.visualstudio.com/docs/configure/settings",
+          "usage" : "summarized"
+        },
+        {
+          "id" : "D4B2293F-300F-578E-B017-0854C667EA66",
+          "publisher" : "Electron",
+          "retrievedAt" : "2026-09-16T00:00:00Z",
+          "tier" : "openSourceDocumentation",
+          "title" : "Electron's documentation for the folders an app uses on macOS",
+          "url" : "https://www.electronjs.org/docs/latest/api/app",
+          "usage" : "summarized"
+        }
+      ],
+      "status" : "verified",
+      "title" : "Visual Studio Code data folder"
+    },
+    {
+      "applicationIdentifier" : "com.microsoft.VSCode",
+      "applicationVersions" : [
+
+      ],
+      "appliesToDescendants" : false,
+      "category" : "applicationSupport",
+      "confidence" : 0.9,
+      "contentKind" : "settings",
+      "contraindications" : [
+        "It holds your settings, keyboard shortcuts, snippets and the state of your workspaces.",
+        "Without settings sync turned on, nothing here can be recovered."
+      ],
+      "creator" : "Visual Studio Code",
+      "id" : "45AA5205-DFBF-50C4-8D3E-3607AB5ED95D",
+      "lastVerifiedAt" : "2026-09-16T00:00:00Z",
+      "macOSVersions" : [
+
+      ],
+      "maximumRecommendedSafetyLevel" : "highRisk",
+      "pattern" : "~/Library/Application Support/Code/User",
+      "purposeSummary" : "Visual Studio Code keeps your settings file inside its folder in Application Support, alongside the rest of the editor's own data.",
+      "regenerability" : "manual",
+      "requirements" : [
+
+      ],
+      "safetyConditions" : [
+
+      ],
+      "sources" : [
+        {
+          "id" : "8CAC8074-F8CB-50D3-AFA7-A1D6F0EDF715",
+          "publisher" : "Microsoft",
+          "retrievedAt" : "2026-09-16T00:00:00Z",
+          "tier" : "vendorDocumentation",
+          "title" : "Visual Studio Code's documentation for user settings and their location",
+          "url" : "https://code.visualstudio.com/docs/configure/settings",
+          "usage" : "summarized"
+        }
+      ],
+      "status" : "verified",
+      "title" : "Visual Studio Code settings"
+    },
+    {
+      "applicationIdentifier" : "com.google.Chrome",
+      "applicationVersions" : [
+
+      ],
+      "appliesToDescendants" : false,
+      "category" : "browserData",
+      "confidence" : 0.9,
+      "contentKind" : "userData",
+      "contraindications" : [
+        "It holds history, bookmarks, cookies and saved passwords; removing it signs you out.",
+        "Anything that is not synced to your account is gone with it.",
+        "The browser cache is a separate folder inside Caches."
+      ],
+      "creator" : "Google Chrome",
+      "id" : "7B44A1E8-86D1-574B-97A0-486D45490A6C",
+      "lastVerifiedAt" : "2026-09-16T00:00:00Z",
+      "macOSVersions" : [
+
+      ],
+      "maximumRecommendedSafetyLevel" : "highRisk",
+      "pattern" : "~/Library/Application Support/Google/Chrome",
+      "purposeSummary" : "Chromium keeps your profile — history, bookmarks and cookies — in Application Support, and puts the browser cache in a separate folder inside Caches.",
+      "regenerability" : "manual",
+      "requirements" : [
+
+      ],
+      "safetyConditions" : [
+
+      ],
+      "sources" : [
+        {
+          "attributionText" : "Documentation from the Chromium source repository.",
+          "id" : "96BAD9E6-1629-5442-9F91-D3BF38516640",
+          "licenseText" : "BSD-3-Clause (Chromium)",
+          "publisher" : "The Chromium Project",
+          "retrievedAt" : "2026-09-16T00:00:00Z",
+          "tier" : "openSourceDocumentation",
+          "title" : "The Chromium project's document describing the user data and cache directories",
+          "url" : "https://chromium.googlesource.com/chromium/src/+/HEAD/docs/user_data_dir.md",
+          "usage" : "summarized"
+        }
+      ],
+      "status" : "verified",
+      "title" : "Google Chrome profile"
+    },
+    {
+      "applicationVersions" : [
+
+      ],
+      "appliesToDescendants" : false,
+      "category" : "applicationSupport",
+      "confidence" : 0.9,
+      "contentKind" : "settings",
+      "contraindications" : [
+        "Removing it resets the IDE and takes the plugins you installed with it.",
+        "The cache is a separate folder inside Caches; that one is the disposable half."
+      ],
+      "creator" : "JetBrains IDEs",
+      "id" : "5593EDFB-B84C-5B51-A401-6A8CEBE8AF0E",
+      "lastVerifiedAt" : "2026-09-16T00:00:00Z",
+      "macOSVersions" : [
+
+      ],
+      "maximumRecommendedSafetyLevel" : "highRisk",
+      "pattern" : "~/Library/Application Support/JetBrains/*",
+      "purposeSummary" : "JetBrains IDEs keep your configuration and the plugins you installed in Application Support, in a folder named after the product and its version.",
+      "regenerability" : "manual",
+      "requirements" : [
+
+      ],
+      "safetyConditions" : [
+
+      ],
+      "sources" : [
+        {
+          "id" : "B1722DBE-7997-576A-82C2-DA42EC654395",
+          "publisher" : "JetBrains",
+          "retrievedAt" : "2026-09-16T00:00:00Z",
+          "tier" : "vendorDocumentation",
+          "title" : "JetBrains' documentation listing where its IDEs keep settings, caches, plugins and logs",
+          "url" : "https://www.jetbrains.com/help/idea/directories-used-by-the-ide-to-store-settings-caches-plugins-and-logs.html",
+          "usage" : "summarized"
+        }
+      ],
+      "status" : "verified",
+      "title" : "JetBrains IDE settings and plugins"
+    },
+    {
+      "applicationVersions" : [
+
+      ],
+      "appliesToDescendants" : true,
+      "category" : "userData",
+      "confidence" : 0.95,
+      "contentKind" : "userData",
+      "contraindications" : [
+        "A backup may be the only copy of what was on a device.",
+        "Remove backups from the Finder, which knows which device each one belongs to."
+      ],
+      "creator" : "Finder",
+      "id" : "08AD2732-B019-5367-ADC4-AFC34F6638F1",
+      "lastVerifiedAt" : "2026-09-16T00:00:00Z",
+      "macOSVersions" : [
+
+      ],
+      "maximumRecommendedSafetyLevel" : "highRisk",
+      "pattern" : "~/Library/Application Support/MobileSync/Backup",
+      "purposeSummary" : "Apple documents this folder as where a Mac keeps backups of an iPhone, iPad or iPod touch, which are managed from the Finder.",
+      "regenerability" : "manual",
+      "requirements" : [
+
+      ],
+      "safetyConditions" : [
+        "The backup is of a device you no longer own, and you have another copy of anything you need."
+      ],
+      "sources" : [
+        {
+          "id" : "0F93ECE8-5CCD-5A04-BF40-731C9926B6E6",
+          "publisher" : "Apple",
+          "retrievedAt" : "2026-09-16T00:00:00Z",
+          "tier" : "officialDocumentation",
+          "title" : "Apple's support article on finding and managing iPhone and iPad backups on a Mac",
+          "url" : "https://support.apple.com/en-us/108809",
+          "usage" : "summarized"
+        }
+      ],
+      "status" : "verified",
+      "title" : "iPhone and iPad backups"
+    },
+    {
+      "applicationVersions" : [
+
+      ],
+      "appliesToDescendants" : true,
+      "category" : "caches",
+      "confidence" : 0.92,
+      "contentKind" : "cache",
+      "contraindications" : [
+        "Some apps put downloads or offline content in their cache folder; check before removing a large one."
+      ],
+      "id" : "CE46EF24-2D03-5536-9FC1-2792C31A5110",
+      "lastVerifiedAt" : "2026-09-16T00:00:00Z",
+      "macOSVersions" : [
+
+      ],
+      "maximumRecommendedSafetyLevel" : "safe",
+      "pattern" : "~/Library/Caches/*",
+      "purposeSummary" : "macOS keeps this folder for data an app can build again by itself, and each app is expected to look after what it leaves there.",
+      "regenerability" : "automatic",
+      "requirements" : [
+
+      ],
+      "safetyConditions" : [
+        "The app that owns the folder is closed.",
+        "You do not depend on something you downloaded inside it being available offline."
+      ],
+      "sources" : [
+        {
+          "id" : "A4798B65-16CD-5974-8910-D9A5425CB596",
+          "publishedAt" : "2018-04-09T00:00:00Z",
+          "publisher" : "Apple",
+          "retrievedAt" : "2026-09-16T00:00:00Z",
+          "tier" : "officialDocumentation",
+          "title" : "Apple's file system guide, describing what belongs in the Library subdirectories",
+          "url" : "https://developer.apple.com/library/archive/documentation/FileManagement/Conceptual/FileSystemProgrammingGuide/FileSystemOverview/FileSystemOverview.html",
+          "usage" : "summarized"
+        }
+      ],
+      "status" : "verified",
+      "title" : "macOS cache folder"
+    },
+    {
+      "applicationVersions" : [
+
+      ],
+      "appliesToDescendants" : true,
+      "category" : "packageManagerCaches",
+      "confidence" : 0.9,
+      "contentKind" : "cache",
+      "contraindications" : [
+        "The next pod install downloads the pods again."
+      ],
+      "creator" : "CocoaPods",
+      "id" : "719670B8-7E9A-53C0-AA10-BF72660443F1",
+      "lastVerifiedAt" : "2026-09-16T00:00:00Z",
+      "macOSVersions" : [
+
+      ],
+      "maximumRecommendedSafetyLevel" : "safe",
+      "pattern" : "~/Library/Caches/CocoaPods",
+      "purposeSummary" : "CocoaPods keeps the pods it downloads in this cache, and its own command clears the cache for one pod or all of them.",
+      "regenerability" : "onDemand",
+      "requirements" : [
+
+      ],
+      "safetyConditions" : [
+        "No pod install is running."
+      ],
+      "sources" : [
+        {
+          "id" : "83E970D3-2049-5F18-A419-917EA1049153",
+          "publisher" : "CocoaPods",
+          "retrievedAt" : "2026-09-16T00:00:00Z",
+          "tier" : "openSourceDocumentation",
+          "title" : "The CocoaPods command reference, covering its cache command",
+          "url" : "https://guides.cocoapods.org/terminal/commands.html",
+          "usage" : "summarized"
+        }
+      ],
+      "status" : "verified",
+      "title" : "CocoaPods download cache"
+    },
+    {
+      "applicationIdentifier" : "com.google.Chrome",
+      "applicationVersions" : [
+
+      ],
+      "appliesToDescendants" : true,
+      "category" : "browserData",
+      "confidence" : 0.9,
+      "contentKind" : "cache",
+      "contraindications" : [
+        "Pages load more slowly once, while the cache fills again."
+      ],
+      "creator" : "Google Chrome",
+      "id" : "6094F173-7D72-50B3-8751-1BA9665C05B8",
+      "lastVerifiedAt" : "2026-09-16T00:00:00Z",
+      "macOSVersions" : [
+
+      ],
+      "maximumRecommendedSafetyLevel" : "safe",
+      "pattern" : "~/Library/Caches/Google/Chrome",
+      "purposeSummary" : "Chromium keeps your profile — history, bookmarks and cookies — in Application Support, and puts the browser cache in a separate folder inside Caches.",
+      "regenerability" : "automatic",
+      "requirements" : [
+        {
+          "kind" : "ownerApplicationNotRunning"
+        }
+      ],
+      "safetyConditions" : [
+        "Chrome is closed."
+      ],
+      "sources" : [
+        {
+          "attributionText" : "Documentation from the Chromium source repository.",
+          "id" : "96BAD9E6-1629-5442-9F91-D3BF38516640",
+          "licenseText" : "BSD-3-Clause (Chromium)",
+          "publisher" : "The Chromium Project",
+          "retrievedAt" : "2026-09-16T00:00:00Z",
+          "tier" : "openSourceDocumentation",
+          "title" : "The Chromium project's document describing the user data and cache directories",
+          "url" : "https://chromium.googlesource.com/chromium/src/+/HEAD/docs/user_data_dir.md",
+          "usage" : "summarized"
+        }
+      ],
+      "status" : "verified",
+      "title" : "Google Chrome cache"
+    },
+    {
+      "applicationVersions" : [
+
+      ],
+      "appliesToDescendants" : true,
+      "category" : "packageManagerCaches",
+      "confidence" : 0.92,
+      "contentKind" : "cache",
+      "contraindications" : [
+        "Anything you install next is downloaded again."
+      ],
+      "creator" : "Homebrew",
+      "id" : "D71E92DA-2D28-50A1-9EC8-9AB99677374E",
+      "lastVerifiedAt" : "2026-09-16T00:00:00Z",
+      "macOSVersions" : [
+
+      ],
+      "maximumRecommendedSafetyLevel" : "safe",
+      "pattern" : "~/Library/Caches/Homebrew",
+      "purposeSummary" : "Homebrew keeps the files it downloads here and clears out stale locks, outdated downloads and old versions when it cleans up, which it does by itself from time to time.",
+      "regenerability" : "onDemand",
+      "requirements" : [
+
+      ],
+      "safetyConditions" : [
+        "No install or upgrade is running."
+      ],
+      "sources" : [
+        {
+          "id" : "E49E6F77-F240-5CC9-BAE6-C0F1C9BB4F3A",
+          "publisher" : "Homebrew",
+          "retrievedAt" : "2026-09-16T00:00:00Z",
+          "tier" : "openSourceDocumentation",
+          "title" : "Homebrew's FAQ, covering the download cache and automatic cleanup",
+          "url" : "https://docs.brew.sh/FAQ",
+          "usage" : "summarized"
+        },
+        {
+          "id" : "8AFE4125-5D93-56EE-96CC-EAADCBDFDE2C",
+          "publisher" : "Homebrew",
+          "retrievedAt" : "2026-09-16T00:00:00Z",
+          "tier" : "openSourceDocumentation",
+          "title" : "Homebrew's manual page, describing what the cleanup command removes",
+          "url" : "https://docs.brew.sh/Manpage",
+          "usage" : "summarized"
+        }
+      ],
+      "status" : "verified",
+      "title" : "Homebrew download cache"
+    },
+    {
+      "applicationVersions" : [
+
+      ],
+      "appliesToDescendants" : true,
+      "category" : "caches",
+      "confidence" : 0.9,
+      "contentKind" : "cache",
+      "contraindications" : [
+        "Opening a project afterwards takes longer while indexes are rebuilt."
+      ],
+      "creator" : "JetBrains IDEs",
+      "id" : "B3269769-ECF8-5163-B578-112F0EED94AB",
+      "lastVerifiedAt" : "2026-09-16T00:00:00Z",
+      "macOSVersions" : [
+
+      ],
+      "maximumRecommendedSafetyLevel" : "safe",
+      "pattern" : "~/Library/Caches/JetBrains/*",
+      "purposeSummary" : "JetBrains IDEs keep caches and logs apart from settings, rebuild cached files the next time a project is opened, and delete the caches of older versions themselves.",
+      "regenerability" : "onDemand",
+      "requirements" : [
+
+      ],
+      "safetyConditions" : [
+        "The IDE is closed."
+      ],
+      "sources" : [
+        {
+          "id" : "B1722DBE-7997-576A-82C2-DA42EC654395",
+          "publisher" : "JetBrains",
+          "retrievedAt" : "2026-09-16T00:00:00Z",
+          "tier" : "vendorDocumentation",
+          "title" : "JetBrains' documentation listing where its IDEs keep settings, caches, plugins and logs",
+          "url" : "https://www.jetbrains.com/help/idea/directories-used-by-the-ide-to-store-settings-caches-plugins-and-logs.html",
+          "usage" : "summarized"
+        },
+        {
+          "id" : "4DAD1471-2E3F-5DC9-A2C9-5CA53F4AA249",
+          "publisher" : "JetBrains",
+          "retrievedAt" : "2026-09-16T00:00:00Z",
+          "tier" : "vendorDocumentation",
+          "title" : "JetBrains' documentation about invalidating IDE caches",
+          "url" : "https://www.jetbrains.com/help/idea/invalidate-caches.html",
+          "usage" : "summarized"
+        }
+      ],
+      "status" : "verified",
+      "title" : "JetBrains IDE cache"
+    },
+    {
+      "applicationVersions" : [
+
+      ],
+      "appliesToDescendants" : true,
+      "category" : "packageManagerCaches",
+      "confidence" : 0.92,
+      "contentKind" : "cache",
+      "contraindications" : [
+        "Installing the same packages again costs time and network traffic."
+      ],
+      "creator" : "pip",
+      "id" : "A30937C5-73D5-58BE-B7DA-7CC8E16CFA9B",
+      "lastVerifiedAt" : "2026-09-16T00:00:00Z",
+      "macOSVersions" : [
+
+      ],
+      "maximumRecommendedSafetyLevel" : "safe",
+      "pattern" : "~/Library/Caches/pip",
+      "purposeSummary" : "pip keeps downloaded packages and built wheels here so it does not fetch them again; removing them only costs time and network traffic later.",
+      "regenerability" : "onDemand",
+      "requirements" : [
+
+      ],
+      "safetyConditions" : [
+        "No install is running."
+      ],
+      "sources" : [
+        {
+          "id" : "FEC16CF5-6E4C-5E84-86FC-E8D0F44BFF09",
+          "publisher" : "pip (Python Packaging Authority)",
+          "retrievedAt" : "2026-09-16T00:00:00Z",
+          "tier" : "openSourceDocumentation",
+          "title" : "pip's documentation about its download and wheel cache",
+          "url" : "https://pip.pypa.io/en/stable/topics/caching/",
+          "usage" : "summarized"
+        }
+      ],
+      "status" : "verified",
+      "title" : "pip download cache"
+    },
+    {
+      "applicationIdentifier" : "com.docker.docker",
+      "applicationVersions" : [
+
+      ],
+      "appliesToDescendants" : true,
+      "category" : "virtualMachines",
+      "confidence" : 0.92,
+      "contentKind" : "userData",
+      "contraindications" : [
+        "The single file holds every image, container and volume, including database volumes.",
+        "Reclaim space from inside Docker instead; the file itself must not be moved or removed in the Finder."
+      ],
+      "creator" : "Docker Desktop",
+      "id" : "0CEA7A0B-72C8-56E0-808B-A9A3A6086058",
+      "lastVerifiedAt" : "2026-09-16T00:00:00Z",
+      "macOSVersions" : [
+
+      ],
+      "maximumRecommendedSafetyLevel" : "highRisk",
+      "pattern" : "~/Library/Containers/com.docker.docker/Data/vms",
+      "purposeSummary" : "Docker Desktop keeps every image, container and volume in one disk image file, frees space only when images are deleted, and warns against moving the file in the Finder.",
+      "regenerability" : "manual",
+      "requirements" : [
+
+      ],
+      "safetyConditions" : [
+
+      ],
+      "sources" : [
+        {
+          "id" : "9C4C8748-D836-5631-AF6F-2ED8DE2661B2",
+          "publisher" : "Docker",
+          "retrievedAt" : "2026-09-16T00:00:00Z",
+          "tier" : "vendorDocumentation",
+          "title" : "Docker Desktop's macOS FAQ, describing the disk image that holds containers and images",
+          "url" : "https://docs.docker.com/desktop/troubleshoot-and-support/faqs/macfaqs/",
+          "usage" : "summarized"
+        }
+      ],
+      "status" : "verified",
+      "title" : "Docker Desktop disk image"
+    },
+    {
+      "applicationIdentifier" : "com.apple.dt.Xcode",
+      "applicationVersions" : [
+
+      ],
+      "appliesToDescendants" : true,
+      "category" : "developerArtifacts",
+      "confidence" : 0.85,
+      "contentKind" : "generatedOutput",
+      "contraindications" : [
+        "Apple's documentation does not describe this folder, so the evidence here is community reporting."
+      ],
+      "creator" : "Xcode",
+      "id" : "F61ECD6E-B6BF-57D8-8D16-5205CDE14DBD",
+      "lastVerifiedAt" : "2026-09-16T00:00:00Z",
+      "macOSVersions" : [
+
+      ],
+      "maximumRecommendedSafetyLevel" : "reviewRequired",
+      "pattern" : "~/Library/Developer/Xcode/DerivedData",
+      "purposeSummary" : "Developers on Apple's forums report that Xcode builds this folder again after it is removed: the project is re-indexed and rebuilt, which takes time but leaves source code untouched. They advise closing Xcode first.",
+      "regenerability" : "onDemand",
+      "requirements" : [
+        {
+          "kind" : "ownerApplicationNotRunning"
+        }
+      ],
+      "safetyConditions" : [
+        "Xcode is closed.",
+        "You can afford one slow build and one re-index afterwards."
+      ],
+      "sources" : [
+        {
+          "attributionText" : "Community discussion on the Apple Developer Forums, written by its participants.",
+          "id" : "384D18FC-3707-5FC4-B22B-BB407A413967",
+          "publishedAt" : "2017-06-01T00:00:00Z",
+          "publisher" : "Apple Developer Forums",
+          "retrievedAt" : "2026-09-16T00:00:00Z",
+          "tier" : "singleCommunityReport",
+          "title" : "Apple Developer Forums discussion about deleting Xcode's DerivedData folder safely",
+          "url" : "https://developer.apple.com/forums/thread/81265",
+          "usage" : "summarized"
+        },
+        {
+          "attributionText" : "Community discussion on the Apple Developer Forums, written by its participants.",
+          "id" : "66A6801B-AB5E-5848-BEED-569DDC610F1A",
+          "publishedAt" : "2016-06-01T00:00:00Z",
+          "publisher" : "Apple Developer Forums",
+          "retrievedAt" : "2026-09-16T00:00:00Z",
+          "tier" : "singleCommunityReport",
+          "title" : "Apple Developer Forums discussion about where DerivedData lives and how to remove it",
+          "url" : "https://developer.apple.com/forums/thread/49033",
+          "usage" : "summarized"
+        }
+      ],
+      "status" : "verified",
+      "title" : "Xcode DerivedData"
+    },
+    {
+      "applicationVersions" : [
+
+      ],
+      "appliesToDescendants" : true,
+      "category" : "applicationSupport",
+      "confidence" : 0.95,
+      "contentKind" : "settings",
+      "contraindications" : [
+        "Removing a preferences file resets that app to its defaults.",
+        "macOS caches preferences while apps run, so changes made in the Finder can be overwritten."
+      ],
+      "id" : "412E333E-7DC6-54AB-908F-3C88C158A24D",
+      "lastVerifiedAt" : "2026-09-16T00:00:00Z",
+      "macOSVersions" : [
+
+      ],
+      "maximumRecommendedSafetyLevel" : "highRisk",
+      "pattern" : "~/Library/Preferences/*",
+      "purposeSummary" : "Preferences holds the settings apps write through the system defaults, and Apple tells developers never to create files there by hand.",
+      "regenerability" : "manual",
+      "requirements" : [
+
+      ],
+      "safetyConditions" : [
+
+      ],
+      "sources" : [
+        {
+          "id" : "A4798B65-16CD-5974-8910-D9A5425CB596",
+          "publishedAt" : "2018-04-09T00:00:00Z",
+          "publisher" : "Apple",
+          "retrievedAt" : "2026-09-16T00:00:00Z",
+          "tier" : "officialDocumentation",
+          "title" : "Apple's file system guide, describing what belongs in the Library subdirectories",
+          "url" : "https://developer.apple.com/library/archive/documentation/FileManagement/Conceptual/FileSystemProgrammingGuide/FileSystemOverview/FileSystemOverview.html",
+          "usage" : "summarized"
+        }
+      ],
+      "status" : "verified",
+      "title" : "Application settings"
+    }
+  ],
+  "formatVersion" : 1,
+  "identifier" : "com.csrworks.originlens.knowledge.core",
+  "policyURL" : "https://github.com/mcesari01/OriginLens/blob/main/docs/COMMUNITY_SOURCE_POLICY.md",
+  "publisher" : "OriginLens",
+  "summary" : "Structured facts about where files come from, with the sources they rest on.",
+  "title" : "OriginLens core knowledge",
+  "version" : 1
+}

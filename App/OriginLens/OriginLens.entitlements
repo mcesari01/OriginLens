@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- App Sandbox: the app can only read folders the user explicitly chooses. -->
+	<key>com.apple.security.app-sandbox</key>
+	<true/>
+	<!-- Read-write access to user-selected folders (write is needed to move items to the Trash). -->
+	<key>com.apple.security.files.user-selected.read-write</key>
+	<true/>
+	<!-- Remember the folders the user granted across launches. -->
+	<key>com.apple.security.files.bookmarks.app-scope</key>
+	<true/>
+	<!-- No network entitlements: OriginLens makes no network connections. Links open in the browser. -->
+</dict>
+</plist>
